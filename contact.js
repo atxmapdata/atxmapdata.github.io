@@ -1,0 +1,32 @@
+import {products} from './catalog.js';
+import {$,esc,wrap,crumb,eyebrow,dept,copyText,download,product,inquiry} from './ui.js';
+const types={product:'Product question',wholesale:'Wholesale',gifts:'Gifts & group orders',sourcing:'Special-order sourcing',producer:'Producer introduction'};
+const f=(title,kind='text',req=false,options=[])=>({title,kind,req,options});
+const count=t=>f(t,'number',true),area=(t,req=false)=>f(t,'textarea',req);
+const org=f('Business name','text',true),web=f('Website or reference link','url'),items=f('Selected products','products'),cats=f('Collections of interest','checks',false,dept);
+const fields={
+ product:[f('Product','product',true),area('Your question',true)],
+ wholesale:[org,f('City','text',true),f('Business type','text',true),web,cats,items,count('Approximate quantity'),f('Target retail price or purchasing budget'),f('Preferred timing'),area('Questions or assortment notes')],
+ gifts:[f('Company or organization'),f('Occasion','text',true),count('Number of recipients'),f('Budget per recipient'),cats,items,f('Delivery locations','select',true,['One location','Multiple locations','To be decided']),f('Required date','date'),area('Gift message or packaging preferences'),area('Food allergies or categories to avoid'),f('Should the gifts match?','select',false,['Identical gifts','May vary','To be decided'])],
+ sourcing:[f('Business or organization'),f('Buyer type','text',true),area('Product description',true),count('Approximate quantity'),f('Intended use','text',true),f('Required country or manufacturing origin'),area('Materials or ingredient requirements'),f('Target budget'),f('Required date','date'),web,area('Questions')],
+ producer:[org,f('Country','text',true),cats,web,area('Production capabilities',true),area('Export experience, if applicable'),area('Short introduction',true)]};
+const faqs=[['Where is Africa in Austin based?','Our customer-facing operation is based in Austin, Texas.'],['Who is the collection for?','Individual shoppers, retailers, designers and organizations buying gifts or larger quantities.'],['Where do the products come from?','The sourcing model begins in Nigeria and includes selected goods from other African countries. Each item has its own proposed origin.'],['Can I buy for my shop?','Use the wholesale inquiry to describe your business, products of interest and expected quantities.'],['Can you arrange gifts for a group?','Share the occasion, recipient count, budget and required date through the gift inquiry.'],['Can I ask for something outside the catalog?','Use a sourcing inquiry for requests within our home, body, pantry and gift categories. Feasibility is assessed before quotation.'],['Are products available to order now?','This is a business concept demonstration. It does not accept orders or payments.']];
+function renderField(a,params){
+ const key=a.title,attrs=' name="'+esc(key)+'"'+(a.req?' required':''),label=esc(key)+(a.req?' <span aria-hidden="true">*</span>':'');
+ const sel=params.get('product');
+ if(['checks','products'].includes(a.kind)){const opts=a.kind==='products'?products.map(p=>[p.name,p.id===sel]):a.options.map(v=>[v,false]);return '<fieldset class="full"><legend>'+label+'</legend><div class="checks">'+opts.map(([v,on])=>'<label><input type="checkbox"'+attrs+' value="'+esc(v)+'" '+(on?'checked':'')+'>'+esc(v)+'</label>').join('')+'</div></fieldset>'}
+ let input;
+ if(a.kind==='product'||a.kind==='select'){const opts=a.kind==='product'?products.map(p=>p.name):a.options;input='<select'+attrs+'><option value="">Choose an option</option>'+opts.map(v=>'<option '+(product(sel)?.name===v?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>'}
+ else if(a.kind==='textarea')input='<textarea'+attrs+' rows="3">'+esc(key==='Questions or assortment notes'?params.get('assortment')||'':'')+'</textarea>';
+ else input='<input type="'+a.kind+'"'+attrs+(a.kind==='number'?' min="1" max="1000000" step="1"':'')+'>';
+ return '<label class="'+(a.kind==='textarea'?'full':'')+'">'+label+input+'</label>'
+}
+export function contact(params){const k=Object.hasOwn(types,params.get('type'))?params.get('type'):'product';
+ return wrap(crumb('Contact')+eyebrow('Contact · Austin, Texas')+'<h1>Let’s find the right products.</h1><p class="lede">Ask about an item, discuss stocking your shop, plan a gift order, or describe something you would like to source.</p><div class="inqlayout"><aside><h3>Your inquiry</h3>'+Object.entries(types).map(([id,t])=>'<a class="'+(id===k?'selected':'')+'" href="'+inquiry(id)+'">'+esc(t)+' <span>→</span></a>').join('')+'</aside><section class="formpanel"><h2>'+esc(types[k])+'</h2><p>Prepare a request to preview and copy. Required fields are marked *.</p><form id="request"><div class="formgrid">'+[f('Contact name','text',true),f('Email','email',true),...fields[k]].map(a=>renderField(a,params)).join('')+'</div><button class="button primary">Preview inquiry <span>→</span></button></form><section id="preview" hidden tabindex="-1"></section></section></div>')+wrap('<h2>Frequently asked questions</h2><div class="faq">'+faqs.map(([q,a])=>'<details><summary>'+q+'</summary><p>'+a+'</p></details>').join('')+'</div>')}
+export function bindContact(params){
+ const form=$('#request'),box=$('#preview');let summary='';
+ form.onsubmit=e=>{e.preventDefault();for(const field of form.querySelectorAll('[required]')){if(!field.value.trim()){field.setCustomValidity('Please enter a value.');field.reportValidity();field.setCustomValidity('');return}}const data=new FormData(form),lines=[];for(const key of new Set(data.keys())){const v=data.getAll(key).map(x=>x.trim()).filter(Boolean).join(', ');if(v)lines.push([key,v])}
+ const type=types[params.get('type')]||types.product;summary='Africa in Austin — '+type+'\n\n'+lines.map(([k,v])=>k+': '+v).join('\n')+'\n\nThis demonstration has not sent your request.';
+ form.hidden=true;box.hidden=false;box.innerHTML='<h3>Inquiry preview</h3><p>This demonstration has not sent your request.</p><dl>'+lines.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl><div class="actions"><button class="button primary" id="copyreq">Copy request</button><button class="button outline" id="savereq">Download request</button><button class="textlink" id="editreq">Edit request</button></div>';
+ box.focus();$('#copyreq').onclick=()=>copyText(summary);$('#savereq').onclick=()=>download('africa-in-austin-inquiry.txt',summary);$('#editreq').onclick=()=>{box.hidden=true;form.hidden=false;form.elements[0].focus()}}
+}
