@@ -118,3 +118,5 @@ hr { border: 0; border-top: 1px solid var(--line); }
   .photo-card, tr, .diagram { break-inside: avoid; }
   .diagram svg { max-width: 380px; }
 }
+.exchange-next { width: min(920px, calc(100% - 40px)); margin: 0 auto 52px; padding-top: 18px; border-top: 1px solid var(--line); }
+.exchange-next a { font-weight: 650; }
