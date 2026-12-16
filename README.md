@@ -10,8 +10,8 @@ Serve this directory with any HTTP static server and open its root. ES modules r
 
 Start a local server from the repository root with `python3 -m http.server 8000 --bind 127.0.0.1`. On Windows with Miniforge, the PowerShell equivalent is `& "$HOME\miniforge3\python.exe" -m http.server 8000 --bind 127.0.0.1`.
 
-- [Find a Charity](http://127.0.0.1:8000/#/charities) supports search, filters and links to individual listings.
-- [Explore the Map](http://127.0.0.1:8000/#/charities/map) shows country totals with a keyboard-accessible list.
+- [Explore the Map](http://127.0.0.1:8000/#/charities) opens by default and shows country totals with a keyboard-accessible list.
+- [Find a Charity](http://127.0.0.1:8000/#/charities/directory) supports search, filters and links to individual listings.
 - [Coordination Opportunities](http://127.0.0.1:8000/#/charities/coordination) compares services and lists shared areas. Use **Copy summary** for one case or group. **Copy report** and **Print report** include all matching rows, even when collapsed.
 - [Austin Connections](http://127.0.0.1:8000/#/charities/austin) keeps introduction drafts in memory while the page is open. Copying a draft is a local action. The site never sends it.
 

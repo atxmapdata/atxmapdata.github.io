@@ -2,14 +2,14 @@ import {esc, url} from '../ui.js';
 import {external, countryPaths} from './common.js';
 
 const views = new Map([
-  ['', ['Find a Charity', 'Find local partners and compare reported services. Check current needs with each organization.']],
   ['map', ['Explore the Map', 'Select a country to see the organizations and services listed there.']],
+  ['directory', ['Find a Charity', 'Find local partners and compare reported services. Check current needs with each organization.']],
   ['coordination', ['Coordination Opportunities', 'See where services intersect and what to ask before starting a new project.']],
   ['austin', ['Austin Connections', 'Explore possible introductions between Austin supporters and organizations in West and Central Africa.']]
 ]);
-const href = name => name ? 'charities/'+name : 'charities';
-export const charityTitle = (slug='') => views.get(slug)?.[0] || 'Page not found';
-export function charityView(slug='') {
+const href = name => 'charities/'+name;
+export const charityTitle = (slug='map') => views.get(slug)?.[0] || 'Page not found';
+export function charityView(slug='map') {
   if (!views.has(slug)) return '<section class="wrap section"><h1>Page not found.</h1><a class="textlink" href="#/charities">Find a charity</a></section>';
   return '<section class="charities"><div class="wrap ch-wait" role="status">Loading the charity directory…</div></section>';
 }
@@ -25,15 +25,15 @@ async function load() {
   return data;
 }
 const pages = {
-  '': () => import('./directory.js').then(m=>m.mountDirectory),
   map: () => import('./map.js').then(m=>m.mountMap),
+  directory: () => import('./directory.js?v=map1').then(m=>m.mountDirectory),
   coordination: () => import('./report.js').then(m=>m.mountReport),
   austin: () => import('./austin.js').then(m=>m.mountAustin)
 };
 
 const symbols = {
-  '':'M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11',
   map:'M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17',
+  directory:'M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11',
   coordination:'M15 5a3 3 0 11-6 0 3 3 0 116 0ZM8 18a3 3 0 11-6 0 3 3 0 116 0Zm14 0a3 3 0 11-6 0 3 3 0 116 0ZM10 8l-4 7m8-7 4 7M8 18h8',
   austin:'M15 8l-3-3a4 4 0 00-5.6 0L2 9.5 7.5 15m1.5-6 4-4a4 4 0 015.5 0L23 9.5 18 15m-9-6q2 3 5 0l5 6a2.5 2.5 0 01-3 2.5 2 2 0 01-3.5 1q-1 2-3.5 0L6 15'
 };
@@ -60,13 +60,14 @@ async function decorate(header) {
 
 function layout(slug,data) {
   const [label,description] = views.get(slug);
-  const heading = slug ? esc(label) : esc(data.title || 'West and Central Africa Charity Directory')
+  const directory = slug === 'directory';
+  const heading = !directory ? esc(label) : esc(data.title || 'West and Central Africa Charity Directory')
     .replace(/^(.+) charity directory$/i, '<span class="ch-kicker">$1</span> Charity Directory');
   const date = new Date(data.as_of+'T00:00:00Z').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
   return `<header class="ch-header">
       <div class="wrap">
         <div class="ch-heading">
-          ${slug?'<a class="ch-kicker" href="#/charities">West and Central Africa · Charities</a>':''}
+          ${directory?'':'<a class="ch-kicker" href="#/charities">West and Central Africa · Charities</a>'}
           <h1>${heading}</h1>
           <p>${esc(description)}</p>
         </div>
@@ -86,7 +87,7 @@ function layout(slug,data) {
     </div>`;
 }
 
-export async function bindCharities(slug='', params) {
+export async function bindCharities(slug='map', params) {
   const section = document.querySelector('#content > .charities');
   if (!section || !views.has(slug)) return;
   try {
@@ -101,7 +102,7 @@ export async function bindCharities(slug='', params) {
       for (const anchor of section.querySelectorAll('.ch-nav a')) {
         const target = anchor.dataset.view;
         const keys = target==='austin'?[]:['region','country','sector'];
-        if (!target || target==='coordination') keys.push('area');
+        if (target==='directory' || target==='coordination') keys.push('area');
         const context = Object.fromEntries(keys.filter(k=>state.get(k)).map(k=>[k,state.get(k)]));
         anchor.href = url(href(target),context);
       }

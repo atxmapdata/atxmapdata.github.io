@@ -5,7 +5,7 @@ const fields = ['region','country','area','sector'];
 const labels = {region:'Region',country:'Country',area:'Service area',sector:'Purpose'};
 const prompts = {region:'Both regions',country:'All countries',area:'All areas',sector:'All purposes'};
 const fold = text => text.normalize('NFD').replace(/\p{M}/gu,'').replace(/[’‘'ʼ]/g,'').toLowerCase();
-const route = (args={}, page='') => esc(url('charities'+page,args));
+const route = (args={}, page='/directory') => esc(url('charities'+page,args));
 const sorted = entries => [...entries].sort((a,b)=>compare(a.org,b.org)||compare(a.country,b.country));
 const perPage = 12;
 const sectorArt = {
@@ -85,7 +85,7 @@ export function mountDirectory(root, data, params) {
     const args = {...state};
     if (pos>1) args.page=pos;
     if (id) args.id=id;
-    saveView(root,'charities',args,replace);
+    saveView(root,'charities/directory',args,replace);
   }
   function draw() {
     if (target) {
