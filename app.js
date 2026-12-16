@@ -2,9 +2,9 @@ import {config,products} from './catalog.js';
 import {$,esc,url,money,product,details,link,btn,img,dept,category,inquiry,cards,crumb,eyebrow,intro,wrap,bag,badge,setQty,syncBag,notice,copyText,download} from './ui.js';
 import {exchange,exchangeTitle,bindExchange} from './exchange/exchange.js';
 import {charityTitle,charityView,bindCharities} from './charities/charities.js?v=map1';
-import {stories,bindStories} from './stories/stories.js';
-import {home} from './home.js?v=stories1';import {wholesale,gifts,sourcing,story,overview} from './pages.js';import {contact,bindContact} from './contact.js';
-const content=$('#content'),staticViews={wholesale,gifts,sourcing,story,stories,overview};const pageNames={shop:'Shop',overview:'Business overview',story:'Our story',stories:'Stories · Anansi and the Pot of Wisdom',wholesale:'Wholesale',sourcing:'Sourcing',contact:'Contact',gifts:'Gifts',bag:'Your bag',order:'Order preview'};
+import {stories,bindStories} from './stories/stories.js?v=lion1';
+import {home} from './home.js?v=lion1';import {wholesale,gifts,sourcing,story,overview} from './pages.js';import {contact,bindContact} from './contact.js';
+const content=$('#content'),staticViews={wholesale,gifts,sourcing,story,stories,overview};const pageNames={shop:'Shop',overview:'Business overview',story:'Our story',stories:'Stories',wholesale:'Wholesale',sourcing:'Sourcing',contact:'Contact',gifts:'Gifts',bag:'Your bag',order:'Order preview'};
 let route='',params=new URLSearchParams(),current;
 function closeMenu(){document.body.classList.remove('navopen');$('#menubtn').setAttribute('aria-expanded','false');$('#menubtn').setAttribute('aria-label','Open navigation')}
 $('#menubtn').onclick=event=>{
@@ -33,6 +33,7 @@ function render(focus=true){const h=location.hash.slice(1).replace(/^\//,'');con
  // Existing charity links with a listing or filters still open the directory.
  let slug=segment;
  if(view==='charities') slug=extra.some(Boolean)?'unknown':segment||(q?'directory':'map');
+ if(route==='stories')content.querySelectorAll('.tale-player video').forEach(player=>player.pause());
  route=view;params=new URLSearchParams(q);current=route==='product'?products.find(p=>p.slug===slug):null;
  const title=(route==='charities'?charityTitle(slug):route==='exchange'?exchangeTitle(slug,params):current?.name)||pageNames[route]||'African goods. Austin roots.';document.title=title+' | '+config.brand;
  content.innerHTML=!route?home():route==='charities'?charityView(slug):route==='exchange'?exchange(slug,params):Object.hasOwn(staticViews,route)?staticViews[route]():route==='shop'?listpage():current?detailpage(current):route==='contact'?contact(params):route==='bag'||route==='order'?basket(route==='order'):wrap('<h1>Page not found.</h1>'+btn('Go to the collection','#/shop'));

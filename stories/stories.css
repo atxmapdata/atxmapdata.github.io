@@ -7,6 +7,7 @@
 @media(max-width:1150px) {
   .navopen .mast nav {max-height:calc(100dvh - 112px);overflow:auto}
 }
+.tale-page-title {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .tale-stage {background:var(--navy);color:var(--paper)}
 .tale-layout,.tale-reading,.tale-feature {display:grid;gap:clamp(30px,5.2vw,84px);align-items:center;padding-block:clamp(40px,5.6vw,90px)}
 .tale-layout {grid-template-columns:minmax(0, .84fr) minmax(0,1.65fr)}
@@ -14,8 +15,8 @@
 .tale-label {font-weight:650;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#f6d593}
 .tale-label svg {width:21px;height:21px}
 .tale-label span {height:1px;width:32px;background:currentColor}
-.tale-stage h1 {font-size:clamp(45px,4.48vw,71px);line-height:1.06;letter-spacing:-.043em;margin-block:24px 20px;text-wrap:balance}
-.tale-stage h1 em {color:#f9d294;font-weight:400}
+.tale-stage h2 {font-size:clamp(45px,4.48vw,71px);line-height:1.06;letter-spacing:-.043em;margin-block:24px 20px;text-wrap:balance}
+.tale-stage h2 em {color:#f9d294;font-weight:400}
 .tale-stage p {font-size:clamp(16px,1.27vw,19px);color:#f2ede3;max-width:37ch}
 .tale-format {font-size:13px;font-weight:550;margin-top:27px;color:#f1dfbf;gap:10px}
 .tale-format i {width:4px;height:4px;border-radius:50%;background:#f3be76}
@@ -32,7 +33,7 @@
 .tale-layout figcaption a:hover {text-decoration:underline}
 .tale-layout figcaption a {color:#f7d499;font-weight:600}
 .tale-reading {grid-template-columns:1fr 1.1fr;align-items:start}
-.tale-reading h2,.tale-feature h2 {font-size:clamp(32px,3vw,51px)}
+.tale-reading h3,.tale-feature h2 {font-size:clamp(32px,3vw,51px)}
 .tale-reading p,.tale-feature p {margin-top:16px;max-width:56ch}
 .tale-book {border-top:1px solid var(--rule)}
 .tale-book details {border-bottom:1px solid var(--rule);padding:0}
@@ -48,14 +49,14 @@
 .tale-poster span {position:absolute;bottom:7%;left:4%;width:52px}
 @media(max-width:960px) {
   .tale-layout {grid-template-columns:1fr;gap:25px}
-  .tale-stage h1 {margin-block:13px}
+  .tale-stage h2 {margin-block:13px}
   .tale-stage p {max-width:58ch}
   .tale-format {margin-top:12px}
 }
 @media(max-width:740px) {
   .tale-reading,.tale-feature {grid-template-columns:minmax(0,1fr);gap:25px}
   .tale-layout,.tale-reading,.tale-feature {padding-block:32px}
-  .tale-stage h1 {font-size:clamp(38px,8.1vw,48px)}
+  .tale-stage h2 {font-size:clamp(38px,8.1vw,48px)}
   .tale-format,.tale-layout figcaption {font-size:12px}
   .tale-label {font-size:11px}
   .tale-poster span {width:50px}
