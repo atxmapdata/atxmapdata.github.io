@@ -1,4 +1,5 @@
 import {product,card,cards,dept,category,shopLink,link,btn,img,wrap,intro,eyebrow,info} from './ui.js';
+import {storyFeature} from './stories/stories.js';
 const collections=[
  ['Home & Living','HOME-01','Textiles, baskets & accessories','Color, texture and craftsmanship for everyday spaces.'],
  ['Bath & Body','BODY-01','Shea, soap & daily rituals','Simple personal-care staples for the routines you enjoy.'],
@@ -14,5 +15,6 @@ export function home(){return '<section class="hero"><img class="heroimg" fetchp
  '<div>'+eyebrow('West and Central Africa')+'<h2>Charity Directory</h2></div>'+
  '<div><p>Find organizations working in West and Central Africa. See who serves the same communities and what to ask before offering support.</p>'+
  '<div class="actions">'+btn('Find a charity','#/charities')+link('Coordination opportunities','#/charities/coordination')+'</div></div></div></section>'+
+ storyFeature()+
  wrap('<div class="storystrip"><div>'+eyebrow('Our story')+'<h2>Built on relationships across the Atlantic.</h2></div><div><p>We bring together local knowledge in Africa with product selection and customer service in Texas. Our business grows through worthwhile products, clear information and repeat trade.</p>'+link('Our story','#/story')+'</div></div>')+
  '<section class="closing wrap"><h2>Shopping for yourself—or for a whole group?</h2><div class="actions">'+link('Shop the collection','#/shop')+link('Wholesale','#/wholesale')+link('Sourcing','#/sourcing')+'</div></section>'}
