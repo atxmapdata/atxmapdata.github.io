@@ -1,0 +1,100 @@
+.ch-report { --report-teal:#176351; --report-pale:#e8f0e8; color:var(--navy); overflow-wrap:anywhere; }
+.ch-report-tools, .ch-report-tools nav, .ch-report-print, .ch-report-tools a,
+.ch-report-actions, .ch-report-links {display:flex; align-items:center; gap:16px; flex-wrap:wrap}
+.ch-report-tools {justify-content:space-between; margin-block:22px}
+.ch-report-tools nav {gap:0; border:1px solid var(--navy);border-radius:4px}
+.ch-report-tools [data-copy-report] {margin-left:auto}
+.ch-report-tools nav a {min-height:46px; font-size:14px; font-weight:650; gap:12px; padding:10px 18px; justify-content:center}
+.ch-report-tools nav a:first-child {border-right:1px solid var(--navy)}
+.ch-report-tools nav a:hover {background:#eee9dd}
+.ch-report-tools nav a[aria-current] {background:var(--navy); color:var(--paper)}
+.ch-report-tools nav span {font-size:12px; font-variant-numeric:tabular-nums; font-weight:600; opacity:.85}
+.ch-report-print {gap:8px; min-height:42px; font-size:14px; font-weight:650; padding:6px 0}
+.ch-report-filters {display:grid; grid-template-columns:1fr 1.45fr 1.45fr 1fr auto; align-items:end; gap:14px}
+.ch-report-filters label {font-size:13px; font-weight:600; min-width:0}
+.ch-report-filters select {display:block; margin-top:5px; color:var(--ink); font-weight:400; font-size:15px; min-height:46px; text-overflow:ellipsis}
+.ch-report-filters a, .ch-report-actions > *, .ch-report-links > *, .ch-report-none a {display:inline-flex; align-items:center; min-height:42px; padding:0; font-weight:650; font-size:14px}
+.ch-report-filters a {text-decoration:underline; text-underline-offset:4px; padding:0 8px; min-height:46px}
+.ch-report-method {font-size:14px; margin:16px 0 20px}
+.ch-report-item {border-top:1px solid var(--rule);break-inside:avoid}
+.ch-report-results {border-bottom:1px solid var(--rule)}
+.ch-report-item:has([aria-expanded="true"]) {background:var(--paper); border-color:var(--navy)}
+.ch-report-item h2 {font:inherit;letter-spacing:normal}
+.ch-report-toggle {display:grid; grid-template-columns:112px 1.6fr 1fr 84px 22px; align-items:center; gap:14px; text-align:left; width:100%; padding:21px clamp(14px,2vw,30px); line-height:1.35}
+.ch-report-toggle:hover {background:#ece6d850}
+.ch-report-number {color:var(--clay); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.09em}
+.ch-report-title {font:500 clamp(21px,1.8vw,28px)/1.17 var(--ser); letter-spacing:-.03em}
+.ch-report-place {font-size:15px; font-weight:500}
+.ch-report-count {font-size:13px;color:var(--muted)}
+.ch-report-mark {display:grid;place-items:center; width:22px;height:22px; color:var(--report-teal)}
+.ch-report-mark:before,.ch-report-mark:after {content:""; grid-area:1/1;width:16px;height:2px;background:currentColor}
+.ch-report-mark:after {transform:rotate(90deg)}
+.ch-report-toggle[aria-expanded=true] .ch-report-mark:after {display:none}
+.ch-report-panel {padding:0 clamp(14px,2vw,30px) 15px}
+.ch-report-reading {max-width:84ch;color:var(--ink);margin:0 0 20px;font-size:16px}
+.ch-report-members {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:12px clamp(16px,2vw,30px)}
+.ch-report-members article {display:flex; flex-direction:column; align-items:start; min-width:0; padding-top:16px; border-top:1px solid var(--rule)}
+.ch-report-members small {font-weight:600; color:var(--report-teal); font-size:13px}
+.ch-report-members h3 {font-size:clamp(21px,1.65vw,25px);letter-spacing:-.025em; line-height:1.15; font-weight:500; margin:8px 0 10px}
+.ch-report-members h3 span {font:500 16px var(--s); color:var(--clay)}
+.ch-report-members article p {font-size:15px; color:var(--ink); margin-bottom:8px; line-height:1.45}
+.ch-report-members article .ch-report-people {font-size:14px;color:var(--muted)}
+.ch-report-people b {display:block; color:var(--ink); font-size:12px; font-weight:650}
+.ch-report-links {margin-top:auto; gap:0 20px; padding-bottom:12px; color:var(--clay)}
+.ch-report-next {background:var(--report-pale); padding:16px 20px; border-left:3px solid var(--report-teal)}
+.ch-report-next b {display:block; font-size:13px; font-weight:700; margin-bottom:3px; color:var(--report-teal)}
+.ch-report-next p {color:var(--ink);font-size:15px;line-height:1.5}
+.ch-report-actions {gap:0 26px; margin-top:7px}
+.ch-report-actions button, .ch-report-none a {border-bottom:1px solid currentColor; min-height:32px}
+.ch-report a:hover, .ch-report-print:hover, .ch-report-actions button:hover {color:var(--clay);text-decoration:underline; text-underline-offset:4px}
+.ch-report-none {padding:32px 0; border-top:1px solid var(--rule); text-align:center}
+.ch-report-paper {display:none}
+@media (max-width:960px) {
+  .ch-report-filters {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .ch-report-filters select {font-size:16px}
+  .ch-report-filters a {justify-self:start;padding:0;min-height:36px}
+  .ch-report-toggle {grid-template-columns:104px minmax(0,1fr) minmax(0,.75fr) 22px;gap:5px 12px}
+  .ch-report-count {grid-column:1;grid-row:2}
+  .ch-report-mark {grid-column:4;grid-row:1/3}
+  .ch-report-title {grid-area:1/2/3/3}
+  .ch-report-place {grid-area:1/3/3/4}
+  .ch-report-number {align-self:end}
+}
+@media (max-width:660px) {
+  .ch-report-tools {gap:4px;margin:14px 0 6px}
+  .ch-report-tools [data-copy-report] {margin-left:0}
+  .ch-report-tools nav {width:100%; display:grid; grid-template-columns:1.2fr 1fr}
+  .ch-report-tools nav a {gap:5px; font-size:13px; padding:9px 4px; text-align:center; flex-wrap:nowrap; height:100%}
+  .ch-report-print {font-size:13px}
+  .ch-report-method {margin:8px 0 16px;font-size:13px}
+  .ch-report-toggle {grid-template-columns:auto 1fr 22px; gap:6px 14px; padding:16px 14px}
+  .ch-report-title {grid-area:2/1/3/3}
+  .ch-report-place {grid-area:3/1/4/3;font-size:14px}
+  .ch-report-count {grid-area:1/2/2/3; font-size:12px}
+  .ch-report-number {font-size:11px;align-self:center}
+  .ch-report-mark {grid-area:1/3/4/4}
+  .ch-report-reading, .ch-report-next p {font-size:14px}
+  .ch-report-members {grid-template-columns:minmax(0,1fr);gap:0}
+  .ch-report-next {padding:14px}
+  .ch-report-actions {gap:0 16px}
+  .ch-report-actions > * {font-size:13px}
+}
+@media print {
+  body:has(.ch-report) {background:white}
+  body:has(.ch-report) :is(.mast,.ribbon,footer,.toast,.skip,.ch-header,.ch-nav,.ch-method) {display:none!important}
+  .charities:has(.ch-report), .charities:has(.ch-report) .wrap {width:100%;max-width:none;margin:0;padding:0}
+  .ch-report .ch-report-panel[hidden], .ch-report-paper {display:block!important}
+  .ch-report-paper::before {content:"Charity coordination report"; display:block; font:21pt var(--ser); margin-bottom:8pt}
+  .ch-report :is(.ch-report-tools,.ch-report-filters,.ch-report-actions,.ch-report-mark) {display:none!important}
+  .ch-report :is(.ch-report-paper,.ch-report-method,.ch-report-toggle,.ch-report-panel,.ch-report-panel p) {font-size:10pt;line-height:1.35}
+  .ch-report .ch-report-toggle {display:flex; padding:10pt 0;gap:8pt}
+  .ch-report .ch-report-title {font-size:15pt}
+  .ch-report .ch-report-panel {padding:0 0 12pt}
+  .ch-report .ch-report-members {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10pt}
+  .ch-report .ch-report-members h3 {font-size:12pt}
+  .ch-report .ch-report-members article {break-inside:avoid; padding-top:6pt}
+  .ch-report .ch-report-links {display:block}
+  .ch-report .ch-report-links a {display:block; min-height:0; font-size:8pt}
+  .ch-report .ch-report-links a[href^="http"]::after {content:" " attr(href);font-weight:400;overflow-wrap:anywhere}
+  .ch-report .ch-report-next {padding:6pt 10pt;break-inside:avoid}
+}

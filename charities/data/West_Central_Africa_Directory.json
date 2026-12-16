@@ -1,0 +1,3136 @@
+{
+  "title": "West and Central Africa charity directory",
+  "as_of": "2026-12-15",
+  "scope": "Selected public examples from 25 countries. Services can be historical. Current availability, funding needs and status are unconfirmed.",
+  "geography": "https://unstats.un.org/unsd/methodology/m49/overview/",
+  "entries": [
+    {
+      "id": "BJ-01",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Borgou",
+      "org": "ADEF ONG",
+      "sector": "Education",
+      "service": "Offers library access and computer classes in Tchaourou",
+      "people": "Students and families in Tchaourou",
+      "source": "https://adefong.org/nos-projets/lisons-a-lunisson-tchaourou/",
+      "website": "https://adefong.org/",
+      "case": ""
+    },
+    {
+      "id": "BJ-02",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Borgou",
+      "org": "EDEN-BÉNIN",
+      "sector": "Education",
+      "service": "Helps girls enroll in school through École pour Tous",
+      "people": "Girls facing barriers to schooling",
+      "source": "https://www.edenbenin.org/",
+      "website": "https://www.edenbenin.org/",
+      "case": ""
+    },
+    {
+      "id": "BJ-03",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Borgou",
+      "org": "Fondation Claudine Talon",
+      "sector": "Health",
+      "service": "Trains community workers to recognize possible obstetric fistula cases",
+      "people": "Women with childbirth injuries",
+      "source": "https://fondationclaudinetalon.org/index.php/le-blog/",
+      "website": "https://fondationclaudinetalon.org/",
+      "case": ""
+    },
+    {
+      "id": "BJ-04",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Cotonou",
+      "org": "Citoyen des Rues International Bénin",
+      "sector": "Protection",
+      "service": "Provides a day center, meals, hygiene and psychosocial support",
+      "people": "Children living on the streets",
+      "source": "https://cdrbenin2018.wixsite.com/foyersonagnon",
+      "website": "https://cdrbenin2018.wixsite.com/foyersonagnon",
+      "case": "12"
+    },
+    {
+      "id": "BJ-05",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Cotonou",
+      "org": "VIA Don Bosco",
+      "sector": "Protection",
+      "service": "Supported rest spaces and literacy classes at Dantokpa market through partners",
+      "people": "Young people working at the market",
+      "source": "https://www.viadonbosco.org/fr/project/les-baraques-sos-offrent-aux-jeunes-un-endroit-de-repos-et-de-securite/",
+      "website": "https://www.viadonbosco.org/",
+      "case": "12"
+    },
+    {
+      "id": "BJ-06",
+      "region": "West Africa",
+      "country": "Benin",
+      "area": "Togbin",
+      "org": "Nature Tropicale ONG",
+      "sector": "Environment",
+      "service": "Organized a 2024 sea turtle conservation workshop with local communities",
+      "people": "Fishers, beach workers and local residents",
+      "source": "https://naturetropicale.org/benin-protection-des-tortues-marines-sogea-satom-au-chevet-des-ongs-action-plus-amshart-et-nature-tropicale/",
+      "website": "https://naturetropicale.org/",
+      "case": ""
+    },
+    {
+      "id": "BF-01",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Kaya",
+      "org": "Morija",
+      "sector": "Disability",
+      "service": "Provides orthopedic surgery and physical rehabilitation",
+      "people": "People with mobility impairments",
+      "source": "https://www.morija.org/programme/centre-medico-chirurgical-kaya/",
+      "website": "https://www.morija.org/",
+      "case": ""
+    },
+    {
+      "id": "BF-02",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Ouagadougou",
+      "org": "Fondation FITIMA Burkina",
+      "sector": "Disability",
+      "service": "Operates a rehabilitation and disability care center",
+      "people": "People with disabilities",
+      "source": "https://www.fitima.org/apropos-de-fitima/",
+      "website": "https://www.fitima.org/",
+      "case": ""
+    },
+    {
+      "id": "BF-03",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Ouagadougou",
+      "org": "Association KEOOGO",
+      "sector": "Protection",
+      "service": "Offers temporary housing, psychosocial support and education",
+      "people": "Street-connected girls and their children",
+      "source": "https://www.keoogo.bf/wp-content/uploads/2024/09/Brochure-village-des-filles_DEF-valide.pdf#page=2",
+      "website": "https://www.keoogo.bf/",
+      "case": "26"
+    },
+    {
+      "id": "BF-04",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Ouagadougou",
+      "org": "Association Taab Yinga",
+      "sector": "Protection",
+      "service": "Combines street outreach, family reconciliation and preparation for employment",
+      "people": "Children and youth living on the streets",
+      "source": "https://atyburkina.org/",
+      "website": "https://atyburkina.org/",
+      "case": "26"
+    },
+    {
+      "id": "BF-05",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Ouagadougou",
+      "org": "Samusocial Burkina Faso",
+      "sector": "Protection",
+      "service": "Combines medical outreach with day services and emergency shelter",
+      "people": "Children and youth living on the streets",
+      "source": "https://www.helloasso.com/associations/samusocial-international/formulaires/4",
+      "website": "",
+      "case": "26"
+    },
+    {
+      "id": "BF-06",
+      "region": "West Africa",
+      "country": "Burkina Faso",
+      "area": "Unspecified",
+      "org": "Association YAM-WEKRE",
+      "sector": "Water",
+      "service": "Installed solar-powered borehole pumps and livestock troughs in 2026",
+      "people": "Households and livestock keepers",
+      "source": "https://yamwekre.org/projet-dacces-a-leau-potable-par-lenergie-solaire/",
+      "website": "https://yamwekre.org/",
+      "case": ""
+    },
+    {
+      "id": "CV-01",
+      "region": "West Africa",
+      "country": "Cabo Verde",
+      "area": "Mindelo",
+      "org": "Espaço Jovem",
+      "sector": "Protection",
+      "service": "Runs youth centers with supervised recreational activities",
+      "people": "Children and teenagers facing exclusion",
+      "source": "https://www.espacojovemsv.org/quem-somos",
+      "website": "https://www.espacojovemsv.org/",
+      "case": "28"
+    },
+    {
+      "id": "CV-02",
+      "region": "West Africa",
+      "country": "Cabo Verde",
+      "area": "Mindelo and Praia",
+      "org": "ACRIDES",
+      "sector": "Protection",
+      "service": "Trained professionals in responding to child abuse in 2022",
+      "people": "Child protection practitioners",
+      "source": "https://acrides.org.cv/wp-content/uploads/2024/05/Relatorio-Anual-2022-pdf.pdf#page=16",
+      "website": "https://acrides.org.cv/",
+      "case": "28"
+    },
+    {
+      "id": "CV-03",
+      "region": "West Africa",
+      "country": "Cabo Verde",
+      "area": "Sal Island",
+      "org": "Project Biodiversity",
+      "sector": "Environment",
+      "service": "Protects nesting turtles and promotes sustainable fishing",
+      "people": "Island communities and fishers",
+      "source": "https://www.projectbiodiversity.org/conservation-in-sal",
+      "website": "https://www.projectbiodiversity.org/",
+      "case": ""
+    },
+    {
+      "id": "CV-04",
+      "region": "West Africa",
+      "country": "Cabo Verde",
+      "area": "Sal Island",
+      "org": "AACTB Child Centre Terra Boa",
+      "sector": "Protection",
+      "service": "Provides care through a community children’s center",
+      "people": "Children of different ages",
+      "source": "https://www.kinderzentrumterraboa.com/english/",
+      "website": "https://www.kinderzentrumterraboa.com/",
+      "case": ""
+    },
+    {
+      "id": "CV-05",
+      "region": "West Africa",
+      "country": "Cabo Verde",
+      "area": "Santiago and São Vicente",
+      "org": "Aldeias Infantis SOS Cabo Verde",
+      "sector": "Protection",
+      "service": "Offers family care and support to prevent separation",
+      "people": "Children at risk of losing parental care",
+      "source": "https://soscaboverde.org.cv/",
+      "website": "https://soscaboverde.org.cv/",
+      "case": ""
+    },
+    {
+      "id": "CI-01",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "org": "Fondazione Soleterre",
+      "sector": "Health",
+      "service": "Provides lodging near the hospital during childhood cancer treatment",
+      "people": "Children undergoing treatment and their families",
+      "source": "https://www.soleterre.org/news-e-storie/inaugurazione-della-nuova-casa-akwaba",
+      "website": "https://www.soleterre.org/",
+      "case": "20"
+    },
+    {
+      "id": "CI-02",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "org": "Groupe Franco-Africain d’Oncologie Pédiatrique (GFAOP)",
+      "sector": "Health",
+      "service": "Connects pediatric cancer teams through a hospital partnership in Treichville",
+      "people": "Pediatric oncology teams and young patients",
+      "source": "https://www.gfaop.org/cote-divoire/",
+      "website": "https://www.gfaop.org/",
+      "case": "20"
+    },
+    {
+      "id": "CI-03",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "org": "Fondation Kaydan",
+      "sector": "Livelihoods",
+      "service": "Organizes entrepreneurship talks for university students",
+      "people": "Young people exploring entrepreneurship",
+      "source": "https://fondationkaydan.com/programmes/la-caravane-de-lentrepreneur",
+      "website": "https://fondationkaydan.com/",
+      "case": ""
+    },
+    {
+      "id": "CI-04",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "org": "Fondation Children of Africa",
+      "sector": "Protection",
+      "service": "Provides transitional shelter, meals and schooling in Plateau",
+      "people": "Children without dependable family care",
+      "source": "https://childrenofafrica.org/la-case-des-enfants/",
+      "website": "https://childrenofafrica.org/",
+      "case": ""
+    },
+    {
+      "id": "CI-05",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "org": "SOS Villages d’Enfants Côte d’Ivoire",
+      "sector": "Protection",
+      "service": "Provides family-based care and community support in Abobo",
+      "people": "Children and families at risk of separation",
+      "source": "https://sos-ci.org/accueil/outrav/abobo/",
+      "website": "https://sos-ci.org/",
+      "case": ""
+    },
+    {
+      "id": "CI-06",
+      "region": "West Africa",
+      "country": "Côte d’Ivoire",
+      "area": "Nawa",
+      "org": "International Cocoa Initiative",
+      "sector": "Protection",
+      "service": "Supported a 2024 child labor coordination workshop in Soubré",
+      "people": "Local child protection organizations and authorities",
+      "source": "https://www.cocoainitiative.org/fr/news/protection-des-enfants-dans-la-region-de-la-nawa-les-acteurs-de-lutte-contre-le-travail-des",
+      "website": "https://www.cocoainitiative.org/",
+      "case": ""
+    },
+    {
+      "id": "GH-01",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "SUM-MAA Foundation",
+      "sector": "Education",
+      "service": "Supplied uniforms, shoes, school bags and books in 2025",
+      "people": "Children whose families cannot afford supplies",
+      "source": "https://www.sum-maafoundation.org/projects.html",
+      "website": "https://www.sum-maafoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "GH-02",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Street Children Empowerment Foundation",
+      "sector": "Education",
+      "service": "Supports school attendance, family reunification, nutrition and counseling",
+      "people": "Street-connected children and their families",
+      "source": "https://www.scef-international.org/",
+      "website": "https://www.scef-international.org/",
+      "case": ""
+    },
+    {
+      "id": "GH-03",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Street Girls Aid",
+      "sector": "Education",
+      "service": "Offers free full-day early education at two centers",
+      "people": "Children ages 0–6 in street-connected families",
+      "source": "https://sgaghana.org/service/ecd-program/",
+      "website": "https://sgaghana.org/",
+      "case": "11"
+    },
+    {
+      "id": "GH-04",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Universal Wonderful Street Academy",
+      "sector": "Education",
+      "service": "Provides informal schooling, meals and help entering formal school",
+      "people": "Street-connected children ages 6–16",
+      "source": "https://www.universalwonderfulstreetacademy.org/",
+      "website": "https://www.universalwonderfulstreetacademy.org/",
+      "case": "11"
+    },
+    {
+      "id": "GH-05",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Food for All Africa",
+      "sector": "Food",
+      "service": "Provides food and nutrition education through district health partnerships",
+      "people": "Pregnant women, nursing mothers and children under five",
+      "source": "https://foodforallafrica.com/minip/",
+      "website": "https://foodforallafrica.com/",
+      "case": ""
+    },
+    {
+      "id": "GH-06",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "MyHelp-YourHelp Foundation",
+      "sector": "Food",
+      "service": "Distributed food packs during street outreach in July 2024",
+      "people": "Children living on the streets",
+      "source": "https://myhelpyourhelp.org/feeding-the-future-myhelp-yourhelp-foundations-commitment-to-street-children-in-accra/",
+      "website": "https://myhelpyourhelp.org/",
+      "case": ""
+    },
+    {
+      "id": "GH-07",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Chance for Children",
+      "sector": "Protection",
+      "service": "Reported meals, classes and counseling at its resource center in 2024",
+      "people": "Street-connected children and young people",
+      "source": "https://chance-for-children.org/en/wp-content/uploads/2025/03/Annual-Report-2024-1.pdf#page=10",
+      "website": "https://chance-for-children.org/en/",
+      "case": ""
+    },
+    {
+      "id": "GH-08",
+      "region": "West Africa",
+      "country": "Ghana",
+      "area": "Accra",
+      "org": "Kinder Paradise",
+      "sector": "Protection",
+      "service": "Provides day care, meals, health care and educational support",
+      "people": "Children and teens needing care or shelter",
+      "source": "https://kinderparadise.org/en/help-for-children-in-ghana/",
+      "website": "https://kinderparadise.org/en/",
+      "case": ""
+    },
+    {
+      "id": "GN-01",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Conakry",
+      "org": "Association pour le Développement du Numérique (ADN)",
+      "sector": "Education",
+      "service": "Teaches practical digital skills in free in-person classes",
+      "people": "Young people and beginning learners",
+      "source": "https://adn-gn.org/",
+      "website": "https://adn-gn.org/",
+      "case": ""
+    },
+    {
+      "id": "GN-02",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Conakry",
+      "org": "Fraternité Médicale Guinée",
+      "sector": "Health",
+      "service": "Provides preventive and outpatient care at a community clinic",
+      "people": "People in the clinic service area",
+      "source": "https://fmg-guinee.org/",
+      "website": "https://fmg-guinee.org/",
+      "case": ""
+    },
+    {
+      "id": "GN-03",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Conakry",
+      "org": "Association Citoyen des Rues Guinée",
+      "sector": "Protection",
+      "service": "Offers a day center and vocational training outside central Conakry",
+      "people": "Children living on the streets",
+      "source": "https://espper.org/cdr-de-guinee-association-citoyen-des-rues-de-guinee/",
+      "website": "",
+      "case": ""
+    },
+    {
+      "id": "GN-04",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Conakry",
+      "org": "Association Hakuna Matata",
+      "sector": "Protection",
+      "service": "Provides residential care and sponsors school fees",
+      "people": "Children needing shelter and school access",
+      "source": "https://association-hakuna-matata.com/",
+      "website": "https://association-hakuna-matata.com/",
+      "case": ""
+    },
+    {
+      "id": "GN-05",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Labé",
+      "org": "Association Villageois 2.0",
+      "sector": "Education",
+      "service": "Offers free computer, office software and internet classes",
+      "people": "Local youth and adults",
+      "source": "https://lesvillageois.org/",
+      "website": "https://lesvillageois.org/",
+      "case": "04"
+    },
+    {
+      "id": "GN-06",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Labé",
+      "org": "Solidarité Suisse-Guinée",
+      "sector": "Education",
+      "service": "Offers vocational classes in computing, sewing and literacy",
+      "people": "Girls and young women",
+      "source": "https://www.solidaritesuisseguinee.org/projets",
+      "website": "https://www.solidaritesuisseguinee.org/",
+      "case": "04"
+    },
+    {
+      "id": "GN-07",
+      "region": "West Africa",
+      "country": "Guinea",
+      "area": "Mélakoré estuary",
+      "org": "Guinée Écologie",
+      "sector": "Livelihoods",
+      "service": "Supplied solar salt production equipment during a coastal livelihoods project",
+      "people": "Salt producers in Kaléyiré and Bouramaya",
+      "source": "https://www.guineeecologie.net/post/l-estuaire-de-melakore-entre-mangrove-survie-et-renaissance-avec-le-projet-melakor%C3%A9-action-plan",
+      "website": "https://www.guineeecologie.net/",
+      "case": ""
+    },
+    {
+      "id": "GW-01",
+      "region": "West Africa",
+      "country": "Guinea-Bissau",
+      "area": "Bissau",
+      "org": "AIDA – Ayuda, Intercambio y Desarrollo",
+      "sector": "Health",
+      "service": "Reported hospital assistance and access to medicines in 2024",
+      "people": "Patients with limited income",
+      "source": "https://ong-aida.org/wp-content/uploads/2025/03/MEMORIA-2024-.pdf#page=21",
+      "website": "https://ong-aida.org/",
+      "case": ""
+    },
+    {
+      "id": "GW-02",
+      "region": "West Africa",
+      "country": "Guinea-Bissau",
+      "area": "Bissau",
+      "org": "Associação ANA",
+      "sector": "Protection",
+      "service": "Provides residential care through Casa do Coração",
+      "people": "Children needing alternative care",
+      "source": "https://associacaoana.org/sobre/",
+      "website": "https://associacaoana.org/",
+      "case": "15"
+    },
+    {
+      "id": "GW-03",
+      "region": "West Africa",
+      "country": "Guinea-Bissau",
+      "area": "Bissau",
+      "org": "SOS Children’s Villages Guinea-Bissau",
+      "sector": "Protection",
+      "service": "Offers family care and community support through its Bissau program",
+      "people": "Children without parental care and families",
+      "source": "https://www.soschildrensvillages.ca/guinea-bissau/sos-childrens-village-bissau",
+      "website": "https://www.soschildrensvillages.ca/guinea-bissau",
+      "case": "15"
+    },
+    {
+      "id": "GW-04",
+      "region": "West Africa",
+      "country": "Guinea-Bissau",
+      "area": "Bissau, Oio, Farim, Bafatá, Gabú and Tombali",
+      "org": "ENDA Santé Guiné-Bissau",
+      "sector": "Health",
+      "service": "Trains community groups to improve access to infectious disease services",
+      "people": "Community health organizations and clients",
+      "source": "https://endasantegb.org/projects/",
+      "website": "https://endasantegb.org/",
+      "case": ""
+    },
+    {
+      "id": "GW-05",
+      "region": "West Africa",
+      "country": "Guinea-Bissau",
+      "area": "Urok Islands",
+      "org": "Tiniguena",
+      "sector": "Environment",
+      "service": "Supports marine conservation and environmental education",
+      "people": "Island communities",
+      "source": "https://www.imvf.org/wp-content/uploads/2024/11/gestao-participativa-de-recursos-comunitarios-na-guine-bissau.pdf#page=57",
+      "website": "https://tiniguena.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-01",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Lower Margibi County",
+      "org": "Initiative for a Better Africa",
+      "sector": "Education",
+      "service": "Supported scholarships and the Lucas Gunz Library at Eagle Nest Academy",
+      "people": "Students and nearby residents",
+      "source": "https://www.ifbafrica.org/library-initiatives-1",
+      "website": "https://www.ifbafrica.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-02",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Maryland County",
+      "org": "Women NGOs Secretariat of Liberia (WONGOSOL)",
+      "sector": "Civic",
+      "service": "Launched mapping of women's organizations, violence response services and referral gaps",
+      "people": "Women’s groups and community service providers",
+      "source": "https://wongosol.org/news/wongosol-launches-spotlight-initiative-20-assessments-in-maryland-stakeholders-pledge-support",
+      "website": "https://wongosol.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-03",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Monrovia",
+      "org": "Liberation Center Liberia",
+      "sector": "Civic",
+      "service": "Organizes a faith-based football tournament for youth outreach",
+      "people": "Young people facing social exclusion",
+      "source": "https://liberationcenterliberia.org/zogo-liberation-cup/",
+      "website": "https://liberationcenterliberia.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-04",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Monrovia",
+      "org": "Friends of Liberia Renewal Ministries",
+      "sector": "Education",
+      "service": "Awarded elementary school scholarships through community outreach in 2025",
+      "people": "Elementary students needing financial assistance",
+      "source": "https://friendsoflrm.org/about-us",
+      "website": "https://friendsoflrm.org/",
+      "case": "30"
+    },
+    {
+      "id": "LR-05",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Monrovia",
+      "org": "Growing Tree Liberia",
+      "sector": "Education",
+      "service": "Paid school fees through Clay Street Kids in 2024–25",
+      "people": "Children from low-income families in downtown Monrovia",
+      "source": "https://growingtreeliberia.org/clay-street-kids/",
+      "website": "https://growingtreeliberia.org/",
+      "case": "30"
+    },
+    {
+      "id": "LR-06",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Montserrado County",
+      "org": "CARE Incorporated",
+      "sector": "Health",
+      "service": "Distributed reading glasses through rural vision outreach",
+      "people": "Rural adults needing vision support",
+      "source": "https://careforliberia.org/programs/",
+      "website": "https://careforliberia.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-07",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Montserrado County",
+      "org": "Help a Mother and Newborn Initiative",
+      "sector": "Health",
+      "service": "Offers pregnancy education, follow-up and support after birth",
+      "people": "Pregnant teens, young mothers and newborns",
+      "source": "https://helpamotherandnewborn.org/",
+      "website": "https://helpamotherandnewborn.org/",
+      "case": ""
+    },
+    {
+      "id": "LR-08",
+      "region": "West Africa",
+      "country": "Liberia",
+      "area": "Montserrado County",
+      "org": "Refuge Place International",
+      "sector": "Health",
+      "service": "Runs low-cost clinics and offers ambulance referrals for complex cases",
+      "people": "Patients in communities with limited care",
+      "source": "https://refugeplaceinternational.net/about-us",
+      "website": "https://refugeplaceinternational.net/",
+      "case": ""
+    },
+    {
+      "id": "ML-01",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Bamako",
+      "org": "Mali Health",
+      "sector": "Health",
+      "service": "Helps women save collectively for family medical costs",
+      "people": "Women and their families",
+      "source": "https://malihealth.org/cooperatives/",
+      "website": "https://malihealth.org/",
+      "case": ""
+    },
+    {
+      "id": "ML-02",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Bamako",
+      "org": "Kanuya Mali",
+      "sector": "Protection",
+      "service": "Offers shelter, family mediation and joint outreach with Samusocial",
+      "people": "Street-connected children and young mothers",
+      "source": "https://www.fondationvieujant.be/kanuya-mali/",
+      "website": "https://www.kanuya-mali.org/",
+      "case": "16"
+    },
+    {
+      "id": "ML-03",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Bamako",
+      "org": "La Maison de Dali",
+      "sector": "Protection",
+      "service": "Supports children’s transition from the streets into community life",
+      "people": "Street-connected children aged six and older",
+      "source": "https://la-maison-de-dali.squarespace.com/nos-objectifs",
+      "website": "https://la-maison-de-dali.squarespace.com/",
+      "case": ""
+    },
+    {
+      "id": "ML-04",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Bamako",
+      "org": "Samusocial Mali",
+      "sector": "Protection",
+      "service": "Runs nighttime outreach and follows up on medical referrals",
+      "people": "Children and youth living on the streets",
+      "source": "https://www.samusocialmali.org/nos-actions/",
+      "website": "https://www.samusocialmali.org/",
+      "case": "16"
+    },
+    {
+      "id": "ML-05",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Ouéléssébougou",
+      "org": "ONG Siraba School",
+      "sector": "Livelihoods",
+      "service": "Teaches tailoring skills to support self-employment",
+      "people": "Girls seeking vocational skills",
+      "source": "https://sirabaschool.org/a-propos/",
+      "website": "https://sirabaschool.org/",
+      "case": ""
+    },
+    {
+      "id": "ML-06",
+      "region": "West Africa",
+      "country": "Mali",
+      "area": "Yirimadio",
+      "org": "Muso",
+      "sector": "Health",
+      "service": "Supports home visits and referrals to a community health center",
+      "people": "Residents needing primary care",
+      "source": "https://www.musohealth.org/post/from-pain-to-hope-yayi-diallo-s-life-changed-thanks-to-muso",
+      "website": "https://www.musohealth.org/",
+      "case": ""
+    },
+    {
+      "id": "MR-01",
+      "region": "West Africa",
+      "country": "Mauritania",
+      "area": "Brakna and Trarza",
+      "org": "ONG ACTIONS",
+      "sector": "Livelihoods",
+      "service": "Supported agricultural productivity and farmer income through a 2024–25 project",
+      "people": "Small family farms",
+      "source": "https://actions-mr.org/ibdaa-akhdar/",
+      "website": "https://actions-mr.org/",
+      "case": ""
+    },
+    {
+      "id": "MR-02",
+      "region": "West Africa",
+      "country": "Mauritania",
+      "area": "Nouakchott",
+      "org": "SESEP",
+      "sector": "Disability",
+      "service": "Trains local teams in pediatric rehabilitation through visiting specialists",
+      "people": "Clinicians supporting children with motor disabilities",
+      "source": "https://www.sesep.org/lieux-de-missions-mauritanie/",
+      "website": "https://www.sesep.org/",
+      "case": ""
+    },
+    {
+      "id": "MR-03",
+      "region": "West Africa",
+      "country": "Mauritania",
+      "area": "Nouakchott",
+      "org": "Association Mauritanienne pour la Santé de la Mère et de l’Enfant (AMSME)",
+      "sector": "Protection",
+      "service": "Offers medical follow-up, counseling and referrals following sexual violence",
+      "people": "Women and children who survived violence",
+      "source": "https://amsme.org/centre-al-wafa-2/",
+      "website": "https://amsme.org/",
+      "case": "27"
+    },
+    {
+      "id": "MR-04",
+      "region": "West Africa",
+      "country": "Mauritania",
+      "area": "Nouakchott",
+      "org": "Association des Femmes Chefs de Famille (AFCF)",
+      "sector": "Protection",
+      "service": "Provides shelter, social support and follow-up for survivors of violence",
+      "people": "Women and girls affected by violence",
+      "source": "https://afcfrim.org/points-decoute/",
+      "website": "https://afcfrim.org/",
+      "case": "27"
+    },
+    {
+      "id": "MR-05",
+      "region": "West Africa",
+      "country": "Mauritania",
+      "area": "Ryad, Nouakchott",
+      "org": "AMES-ED",
+      "sector": "Education",
+      "service": "Distributed school supplies for the 2026 school year",
+      "people": "Children who have lost parents",
+      "source": "https://www.amesed.org/fr/education",
+      "website": "https://www.amesed.org/fr",
+      "case": ""
+    },
+    {
+      "id": "NE-01",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Maradi Region",
+      "org": "WaterAid Niger",
+      "sector": "Water",
+      "service": "Works to make water and sanitation services more climate resilient",
+      "people": "Communities in the Goulbi N’Maradi basin",
+      "source": "https://www.wateraid.org/global/our-work/where-we-work/niger",
+      "website": "https://www.wateraid.org/",
+      "case": ""
+    },
+    {
+      "id": "NE-02",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Mirriah and Dakoro",
+      "org": "Alliance for International Medical Action (ALIMA)",
+      "sector": "Health",
+      "service": "Reported simplified treatment for childhood acute malnutrition in 2024",
+      "people": "Children with acute malnutrition",
+      "source": "https://alima.ngo/wp-content/uploads/2025/09/Rapport-Annuel-ALIMA-2024-1.pdf#page=15",
+      "website": "https://alima.ngo/",
+      "case": "25"
+    },
+    {
+      "id": "NE-03",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Mirriah and Dakoro",
+      "org": "Bien Être de la Femme et de l’Enfant au Niger (BEFEN)",
+      "sector": "Health",
+      "service": "Reported health and nutrition projects across several districts in 2025",
+      "people": "Communities facing health and nutrition needs",
+      "source": "https://climateactionaccelerator.org/wp-content/uploads/2025/09/MASTER-SLIDE_FDRs-Afrique_sept2025.pdf#page=17",
+      "website": "",
+      "case": "25"
+    },
+    {
+      "id": "NE-04",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Niamey",
+      "org": "ONG FDC Niger",
+      "sector": "Education",
+      "service": "Helped deliver ten classrooms at Garba Hamani school",
+      "people": "Schoolchildren in Niamey",
+      "source": "https://www.fdcniger.org/",
+      "website": "https://www.fdcniger.org/",
+      "case": ""
+    },
+    {
+      "id": "NE-05",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Niamey",
+      "org": "ANTD Niger",
+      "sector": "Protection",
+      "service": "Provides transitional shelter for vulnerable children on the move",
+      "people": "Children traveling or displaced",
+      "source": "https://antd-niger.org/36-2/",
+      "website": "https://antd-niger.org/",
+      "case": ""
+    },
+    {
+      "id": "NE-06",
+      "region": "West Africa",
+      "country": "Niger",
+      "area": "Niamey outskirts",
+      "org": "ONG Karkara",
+      "sector": "Livelihoods",
+      "service": "Supported dairy cooperatives and access to local markets in 2023–26",
+      "people": "Small dairy producers",
+      "source": "https://www.ong-karkara.org/gallery/DEPLIANT%20NARIINDU.pdf#page=2",
+      "website": "https://www.ong-karkara.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-01",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Abuja",
+      "org": "Alfred Cecilia Tessy Foundation",
+      "sector": "Health",
+      "service": "Promoted free breast, cervical and prostate cancer screening in Jabi",
+      "people": "Members of the public",
+      "source": "https://alfredceciliatessyfoundation.org/project/international-cancer-day/",
+      "website": "https://alfredceciliatessyfoundation.org/",
+      "case": "24"
+    },
+    {
+      "id": "NG-02",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Abuja",
+      "org": "Run For a Cure Africa",
+      "sector": "Health",
+      "service": "Provided free breast cancer examinations and scans through a multisite campaign",
+      "people": "Women and men seeking screening",
+      "source": "https://www.rfcafrica.org/",
+      "website": "https://www.rfcafrica.org/",
+      "case": "24"
+    },
+    {
+      "id": "NG-03",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Borno State",
+      "org": "Community Resilience and Sustainable Development Initiative",
+      "sector": "Education",
+      "service": "Offers nonformal literacy and numeracy classes to support school entry",
+      "people": "Children outside school, including street-connected children",
+      "source": "https://crsdnigeria.org/our-project/",
+      "website": "https://crsdnigeria.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-04",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Borno State",
+      "org": "Hallmark Leadership Initiative",
+      "sector": "Education",
+      "service": "Helped girls in Jere and Mafa transition into formal schools",
+      "people": "Girls in communities affected by displacement",
+      "source": "https://www.hallmarkleadership.org/",
+      "website": "https://www.hallmarkleadership.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-05",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Enugu Ezike, Enugu",
+      "org": "Franca Ezugwu Foundation",
+      "sector": "Education",
+      "service": "Offers university scholarships to students facing financial hardship",
+      "people": "Local secondary school graduates",
+      "source": "https://www.ueducationfoundation.org/",
+      "website": "https://francaezugwufoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-06",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Gubio and Magumeri, Borno",
+      "org": "Youth Integrated for Positive Development Initiative",
+      "sector": "Water",
+      "service": "Repairs water sources and builds boreholes through the ENRICH project",
+      "people": "Communities affected by conflict",
+      "source": "https://www.yipdi.org/enrich-bha-project",
+      "website": "https://www.yipdi.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-07",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Kano State",
+      "org": "Humanity First",
+      "sector": "Health",
+      "service": "Provides eye screening and cataract surgery in Kano",
+      "people": "Eye patients, especially older adults",
+      "source": "https://humanityfirst.org/gift-of-sight-nigeria-clinics/",
+      "website": "https://humanityfirst.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-08",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Kano State",
+      "org": "Kano Leads",
+      "sector": "Health",
+      "service": "Coordinated free eye tests with Al Basar Foundation",
+      "people": "Community members seeking eye tests",
+      "source": "https://kanoleads.org/",
+      "website": "https://kanoleads.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-09",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "Lagos Beach Cleaners",
+      "sector": "Environment",
+      "service": "Organizes coastal cleanups and education about plastic pollution",
+      "people": "Coastal residents and volunteers",
+      "source": "https://www.lagosbeachcleaners.org/about-us",
+      "website": "https://www.lagosbeachcleaners.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-10",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "SustyVibes",
+      "sector": "Environment",
+      "service": "Teaches sustainability and recycling through school activities",
+      "people": "Secondary school students and teachers",
+      "source": "https://sustyvibes.org/programs/susty-schools",
+      "website": "https://sustyvibes.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-11",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "FoodClique Support Initiative",
+      "sector": "Food",
+      "service": "Announced school snacks and weekly rations in Ibeju Lekki and Lagos Mainland",
+      "people": "Preschool and early primary pupils",
+      "source": "https://foodclique.org/project/give-clean-water/",
+      "website": "https://foodclique.org/",
+      "case": "08"
+    },
+    {
+      "id": "NG-12",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "Lagos Food Bank Initiative",
+      "sector": "Food",
+      "service": "Provides school meals through EDUFOOD in Agege",
+      "people": "Students in low-cost private schools",
+      "source": "https://lagosfoodbank.org/campaigns/edufood/",
+      "website": "https://lagosfoodbank.org/",
+      "case": "08"
+    },
+    {
+      "id": "NG-13",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "Meals for All",
+      "sector": "Food",
+      "service": "Distributes household food rations through public primary schools",
+      "people": "Pupils and their families",
+      "source": "https://meals4all.org/about/",
+      "website": "https://meals4all.org/",
+      "case": "08"
+    },
+    {
+      "id": "NG-14",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "Sickle Cell Advocacy and Management Initiative",
+      "sector": "Health",
+      "service": "Provided sickle cell education in Surulere secondary schools in 2020",
+      "people": "Secondary school students",
+      "source": "https://sicklecelladvocacy.org/projects/",
+      "website": "https://sicklecelladvocacy.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-15",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "org": "Sickle Cell Foundation Nigeria",
+      "sector": "Health",
+      "service": "Supports dedicated sickle cell clinics and supplies free medicines",
+      "people": "People with sickle cell disease",
+      "source": "https://sicklecellfoundation.com/about-us",
+      "website": "https://sicklecellfoundation.com/",
+      "case": ""
+    },
+    {
+      "id": "NG-16",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos and Ogun states",
+      "org": "AGE Network",
+      "sector": "Livelihoods",
+      "service": "Runs vocational training and leadership workshops through VET4Women",
+      "people": "Women and girls facing economic hardship",
+      "source": "https://agenetwork.org/vet4women-initiative/",
+      "website": "https://agenetwork.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-17",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Lagos and Ogun states",
+      "org": "EGO Foundation",
+      "sector": "Livelihoods",
+      "service": "Trains women in textile production, tailoring and business skills",
+      "people": "Young women seeking vocational training",
+      "source": "https://egofoundation.org.ng/projects/women-traditional-textile-design-wttd/",
+      "website": "https://egofoundation.org.ng/",
+      "case": ""
+    },
+    {
+      "id": "NG-18",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Maiduguri, Borno",
+      "org": "Inara Foundation",
+      "sector": "Disability",
+      "service": "Provides specialist education, rehabilitation therapies and family counseling",
+      "people": "Children with disabilities and their families",
+      "source": "https://inarafoundation.ng/special-needs.html",
+      "website": "https://inarafoundation.ng/",
+      "case": ""
+    },
+    {
+      "id": "NG-19",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Maiduguri, Borno",
+      "org": "Al-Amaanah Aid",
+      "sector": "Relief",
+      "service": "Distributed meals to families affected by the 2024 floods",
+      "people": "Families affected by flooding",
+      "source": "https://alamaanahaid.org/our-projects/",
+      "website": "https://alamaanahaid.org/",
+      "case": "10"
+    },
+    {
+      "id": "NG-20",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Maiduguri, Borno",
+      "org": "FRAD Foundation",
+      "sector": "Relief",
+      "service": "Provided meals in displacement camps after the 2024 floods",
+      "people": "People displaced by flooding",
+      "source": "https://fradfoundation.org/",
+      "website": "https://fradfoundation.org/",
+      "case": "10"
+    },
+    {
+      "id": "NG-21",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Makoko, Lagos",
+      "org": "Emmanuel Eze Foundation",
+      "sector": "Education",
+      "service": "Funded school fees and computer training for children",
+      "people": "Children in Makoko",
+      "source": "https://www.emmanuelezefoundation.org/",
+      "website": "https://www.emmanuelezefoundation.org/",
+      "case": "02"
+    },
+    {
+      "id": "NG-22",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Makoko, Lagos",
+      "org": "Eweh’s Foundation",
+      "sector": "Education",
+      "service": "Reported opening a school in 2023 for previously excluded children",
+      "people": "Children outside formal schooling",
+      "source": "https://www.ewehsfoundation.org/news-details/?id=1",
+      "website": "https://www.ewehsfoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "NG-23",
+      "region": "West Africa",
+      "country": "Nigeria",
+      "area": "Makoko, Lagos",
+      "org": "Slum2School Africa",
+      "sector": "Education",
+      "service": "Equips public primary schools with digital learning facilities",
+      "people": "Primary school pupils and teachers",
+      "source": "https://slum2school.org/wp-content/uploads/2025/12/Model-Public-Primary-School-Makoko.pdf#page=18",
+      "website": "https://slum2school.org/",
+      "case": "02"
+    },
+    {
+      "id": "SN-01",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Dakar",
+      "org": "Empire des Enfants",
+      "sector": "Protection",
+      "service": "Offers emergency shelter and helps children return to family care",
+      "people": "Children living on the streets",
+      "source": "https://empiredesenfants.sn/",
+      "website": "https://empiredesenfants.sn/",
+      "case": ""
+    },
+    {
+      "id": "SN-02",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Dakar",
+      "org": "Samu Social Sénégal",
+      "sector": "Protection",
+      "service": "Sends mobile teams to provide emergency medical and social support",
+      "people": "Children and youth living on the streets",
+      "source": "https://samusocialsenegal.com/nos-actions/",
+      "website": "https://samusocialsenegal.com/",
+      "case": ""
+    },
+    {
+      "id": "SN-03",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Dakar",
+      "org": "Village Pilote",
+      "sector": "Protection",
+      "service": "Links street outreach to residential care, schooling and vocational training",
+      "people": "Children and youth living on the streets",
+      "source": "https://www.amisdesenfantsdumonde.org/programme/village-pilote-centre-du-lac-rose-centre-daccueil-des-enfants-des-rues/",
+      "website": "https://villagepilote.org/",
+      "case": ""
+    },
+    {
+      "id": "SN-04",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Kolda Region",
+      "org": "Banouna Ba Foundation",
+      "sector": "Education",
+      "service": "Provides a study library, computer access and scholarships",
+      "people": "Girls and young people",
+      "source": "https://banouna.com/",
+      "website": "https://banouna.com/",
+      "case": ""
+    },
+    {
+      "id": "SN-05",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Kolda Region",
+      "org": "ONG Le Soleil",
+      "sector": "Education",
+      "service": "Provides early learning materials and trains teachers",
+      "people": "Young children and teachers",
+      "source": "https://onglesoleil.org/",
+      "website": "https://onglesoleil.org/",
+      "case": "03"
+    },
+    {
+      "id": "SN-06",
+      "region": "West Africa",
+      "country": "Senegal",
+      "area": "Kolda Region",
+      "org": "Save Our Girls",
+      "sector": "Education",
+      "service": "Distributed school kits in 2026 and promotes girls’ school retention",
+      "people": "Students from disadvantaged households",
+      "source": "https://aps.sn/kolda-une-association-fait-de-leducation-des-filles-son-levier-pour-le-developpement-local/",
+      "website": "",
+      "case": "03"
+    },
+    {
+      "id": "SL-01",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Angels to Angels Sierra Leone",
+      "sector": "Education",
+      "service": "Funds scholarships beyond primary school",
+      "people": "Girls continuing their education",
+      "source": "https://www.angelstoangelssl.com/our-impact",
+      "website": "https://www.angelstoangelssl.com/",
+      "case": ""
+    },
+    {
+      "id": "SL-02",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Francis Koroma Foundation",
+      "sector": "Education",
+      "service": "Reported 2023–2025 scholarship awards at Prince of Wales School",
+      "people": "High-achieving students facing financial barriers",
+      "source": "https://franciskoromafoundation.org/programs/scholarship/",
+      "website": "https://franciskoromafoundation.org/",
+      "case": "01"
+    },
+    {
+      "id": "SL-03",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Krio Descendants Union of Texas",
+      "sector": "Education",
+      "service": "Funds tuition, books and exams at schools including Prince of Wales School",
+      "people": "Students at three eligible schools",
+      "source": "https://kduoftexas.org/programs/scholarships/",
+      "website": "https://kduoftexas.org/",
+      "case": "01"
+    },
+    {
+      "id": "SL-04",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "We Yone Child Foundation",
+      "sector": "Education",
+      "service": "Runs primary schools in Kroo Bay and George Brook",
+      "people": "Primary school children in underserved communities",
+      "source": "https://grassrootsjusticenetwork.org/connect/organization/we-yone-child-foundation/",
+      "website": "https://weyonechildfoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "SL-05",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Lift A Village",
+      "sector": "Food",
+      "service": "Distributes meals with Social Workers Sierra Leone",
+      "people": "Unhoused people with mental health needs",
+      "source": "https://www.liftavillage.org/what-we-do",
+      "website": "https://www.liftavillage.org/",
+      "case": ""
+    },
+    {
+      "id": "SL-06",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Sisterland",
+      "sector": "Housing",
+      "service": "Offers emergency shelter, medical care and support returning to family",
+      "people": "Mothers and children experiencing homelessness",
+      "source": "https://www.sisterland.org/",
+      "website": "https://www.sisterland.org/",
+      "case": ""
+    },
+    {
+      "id": "SL-07",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "org": "Rainbo Initiative",
+      "sector": "Protection",
+      "service": "Offers free medical care, counseling and referrals",
+      "people": "Survivors of sexual and gender-based violence",
+      "source": "https://rainboinitiative.org/response-2/",
+      "website": "https://rainboinitiative.org/",
+      "case": ""
+    },
+    {
+      "id": "SL-08",
+      "region": "West Africa",
+      "country": "Sierra Leone",
+      "area": "Unspecified",
+      "org": "Project Pikin",
+      "sector": "Education",
+      "service": "Provides school sponsorship, weekly mentoring and menstrual hygiene supplies",
+      "people": "Girls facing barriers to education",
+      "source": "https://projectpikinsl.wixsite.com/website",
+      "website": "https://projectpikinsl.wixsite.com/website",
+      "case": ""
+    },
+    {
+      "id": "GM-01",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "Brikama area",
+      "org": "Sponsor A Gambian Teacher",
+      "sector": "Education",
+      "service": "Sponsors teacher training near Jallanbang Village",
+      "people": "Local trainee teachers and schoolchildren",
+      "source": "https://sponsoragambianteacher.org/",
+      "website": "https://sponsoragambianteacher.org/",
+      "case": ""
+    },
+    {
+      "id": "GM-02",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "Kanifing",
+      "org": "Horizons Trust Gambia",
+      "sector": "Health",
+      "service": "Trained Kanifing General Hospital staff in maternity and newborn care",
+      "people": "Mothers, newborns and maternity staff",
+      "source": "https://www.horizons-trust.com/horizons-trust-gambia-delivers-life-saving-training-for-mothers-and-babies/",
+      "website": "https://www.horizons-trust.com/",
+      "case": "22"
+    },
+    {
+      "id": "GM-03",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "Kanifing",
+      "org": "Impact Health-The Gambia",
+      "sector": "Health",
+      "service": "Donated medical supplies to Kanifing General Hospital",
+      "people": "Public hospital staff and patients",
+      "source": "https://ihtg.org/ihtg-activities/",
+      "website": "https://ihtg.org/",
+      "case": "22"
+    },
+    {
+      "id": "GM-04",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "Kotu",
+      "org": "The Don McMath Foundation",
+      "sector": "Education",
+      "service": "Provides free schooling, uniforms, books and school equipment",
+      "people": "Children from low-income families",
+      "source": "https://www.donmcmath.org/school/",
+      "website": "https://www.donmcmath.org/",
+      "case": ""
+    },
+    {
+      "id": "GM-05",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "National",
+      "org": "Clean Earth Gambia",
+      "sector": "Environment",
+      "service": "Organizes climate education, tree planting and coastal conservation",
+      "people": "Young people and local communities",
+      "source": "https://cleanearthgambia.org/",
+      "website": "https://cleanearthgambia.org/",
+      "case": ""
+    },
+    {
+      "id": "GM-06",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "West Coast Region",
+      "org": "Speak Out Africa Initiative",
+      "sector": "Livelihoods",
+      "service": "Trains groundnut growers in Foni and helps them access farming resources",
+      "people": "Women farmers in Foni",
+      "source": "https://speakoutafricainitiative.org/gambia/",
+      "website": "https://speakoutafricainitiative.org/",
+      "case": ""
+    },
+    {
+      "id": "GM-07",
+      "region": "West Africa",
+      "country": "The Gambia",
+      "area": "West Coast Region",
+      "org": "Blue Sands Foundation",
+      "sector": "Water",
+      "service": "Reported 2024 drinking water boreholes in communities including Kitty Fula Kunda",
+      "people": "Households needing safe drinking water",
+      "source": "https://www.bluesandsfoundation.gm/safe-water-access",
+      "website": "https://www.bluesandsfoundation.gm/",
+      "case": ""
+    },
+    {
+      "id": "TG-01",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Dapaong",
+      "org": "Eau, Agriculture et Santé en milieu Tropical (EAST)",
+      "sector": "Water",
+      "service": "Supports neighborhood water kiosks, school water points and sanitation",
+      "people": "Students and neighborhood residents",
+      "source": "https://asso-east.org/togodapaong.html",
+      "website": "https://asso-east.org/",
+      "case": ""
+    },
+    {
+      "id": "TG-02",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Kara",
+      "org": "ONG ALAFIA",
+      "sector": "Civic",
+      "service": "Trains community groups in Assoli on rights and preventing gender-based violence",
+      "people": "Women’s groups and civil society organizations",
+      "source": "https://www.alafiatogo.org/post/projet-de-promotion-et-de-protection-des-droits-et-%C3%A9galit%C3%A9s-ppde-des-genres-au-togo-r%C3%A9gions-de-la",
+      "website": "https://www.alafiatogo.org/",
+      "case": ""
+    },
+    {
+      "id": "TG-03",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Kara",
+      "org": "Integrate Health",
+      "sector": "Health",
+      "service": "Supports primary care across five districts in the Kara region",
+      "people": "Families, including mothers and young children",
+      "source": "https://integratehealth.org/togo/",
+      "website": "https://integratehealth.org/",
+      "case": ""
+    },
+    {
+      "id": "TG-04",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Lomé",
+      "org": "Hälsa International Togo",
+      "sector": "Education",
+      "service": "Provides weekly literacy classes and tutoring through TUTUDO",
+      "people": "Out-of-school children and girls experiencing exclusion",
+      "source": "https://halsainternational.org/nos-projets/projet-tutudo-enfants-et-jeunes-filles-descolarises/",
+      "website": "https://halsainternational.org/",
+      "case": "13"
+    },
+    {
+      "id": "TG-05",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Lomé",
+      "org": "Les Amis pour une Nouvelle Génération des Enfants (A.N.G.E.)",
+      "sector": "Protection",
+      "service": "Offers temporary shelter and schooling before family reunification",
+      "people": "Children separated from their families",
+      "source": "https://assoange.wixsite.com/ong-ange-togo/s-projects-side-by-side",
+      "website": "https://assoange.wixsite.com/ong-ange-togo",
+      "case": "13"
+    },
+    {
+      "id": "TG-06",
+      "region": "West Africa",
+      "country": "Togo",
+      "area": "Lomé",
+      "org": "Mouvement d’Action pour la Réinsertion des Enfants Marginalisés (MAREM)",
+      "sector": "Protection",
+      "service": "Provides street outreach, psychosocial support and school reintegration planning",
+      "people": "Children living on the streets",
+      "source": "https://www.maremvision.org/pages/centreAccueil",
+      "website": "https://www.maremvision.org/",
+      "case": "13"
+    },
+    {
+      "id": "AO-01",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Chibia",
+      "org": "People in Need",
+      "sector": "Water",
+      "service": "Coordinated drought preparations and water point repairs with World Vision",
+      "people": "Households affected by drought",
+      "source": "https://www.peopleinneed.net/anticipatory-action-in-angola-supporting-communities-to-reduce-crisis-impacts-13031gp",
+      "website": "https://www.peopleinneed.net/",
+      "case": "09"
+    },
+    {
+      "id": "AO-02",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Chibia",
+      "org": "World Vision Angola",
+      "sector": "Water",
+      "service": "Distributed water kits and supported borehole repairs with People in Need",
+      "people": "Households affected by drought",
+      "source": "https://www.wvi.org/stories/angola/assessment-impact-anticipatory-action-project-mitigating-effects-el-nino-southern",
+      "website": "https://www.wvi.org/angola",
+      "case": "09"
+    },
+    {
+      "id": "AO-03",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Luanda",
+      "org": "ADPP Angola",
+      "sector": "Education",
+      "service": "Runs a teacher training college",
+      "people": "Future school teachers",
+      "source": "https://www.adpp-angola.org/pt/escola-de-magisterio-adpp",
+      "website": "https://www.adpp-angola.org/",
+      "case": ""
+    },
+    {
+      "id": "AO-04",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Luanda",
+      "org": "Associação O’MBALA – O Mundo Ler",
+      "sector": "Education",
+      "service": "Offers tutoring, academic mentoring and technology education",
+      "people": "Children and young people facing educational barriers",
+      "source": "https://ongombala.org/sobre.html",
+      "website": "https://ongombala.org/",
+      "case": ""
+    },
+    {
+      "id": "AO-05",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Luanda",
+      "org": "Fundação Ochoa Arez",
+      "sector": "Food",
+      "service": "Provides meals through local church volunteers",
+      "people": "Children living on the street",
+      "source": "https://ochoacares.com/pt/home-portugues/",
+      "website": "https://ochoacares.com/",
+      "case": "07"
+    },
+    {
+      "id": "AO-06",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Luanda",
+      "org": "We Care Angola",
+      "sector": "Food",
+      "service": "Provides meals and school support through Lagoinha Luanda",
+      "people": "Children facing hardship",
+      "source": "https://www.wecareangola.org/about/",
+      "website": "https://www.wecareangola.org/",
+      "case": "07"
+    },
+    {
+      "id": "AO-07",
+      "region": "Central Africa",
+      "country": "Angola",
+      "area": "Luanda Province",
+      "org": "Toque de Amor",
+      "sector": "Food",
+      "service": "Organizes community soup meals across Luanda Province",
+      "people": "Children, older adults and unemployed adults",
+      "source": "https://toquedeamor.org/projeto-sopa-do-amor",
+      "website": "https://toquedeamor.org/",
+      "case": "07"
+    },
+    {
+      "id": "CM-01",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Bamenda",
+      "org": "Apoti Development Association",
+      "sector": "Education",
+      "service": "Helped pay school fees in November 2026",
+      "people": "Children needing fee assistance",
+      "source": "https://apotidev.org/projects/",
+      "website": "https://apotidev.org/",
+      "case": "05"
+    },
+    {
+      "id": "CM-02",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Bamenda",
+      "org": "Enterprise Development & Governance Facility (EDGF)",
+      "sector": "Education",
+      "service": "Helps children attend school by covering fees",
+      "people": "Orphans and children in low-income families",
+      "source": "https://www.edgfo.org/about-us",
+      "website": "https://www.edgfo.org/",
+      "case": "05"
+    },
+    {
+      "id": "CM-03",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Bamenda",
+      "org": "Community Creative Center for Women and Girls with Disabilities (CCCWGD)",
+      "sector": "Livelihoods",
+      "service": "Taught bookkeeping, business management and food preparation",
+      "people": "Women and girls with disabilities",
+      "source": "https://www.cccwgd.org/report-on-economic-empowerment-and-gender-based-violence-gbv-prevention-workshop-for-women-and-girls-with-disabilities/",
+      "website": "https://www.cccwgd.org/",
+      "case": ""
+    },
+    {
+      "id": "CM-04",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Buea",
+      "org": "Hadassah Foundation Cameroon",
+      "sector": "Health",
+      "service": "Runs school mental health workshops and substance use prevention campaigns",
+      "people": "Students and teachers",
+      "source": "https://hadassahfoundationcam.org/projects/school-mental-health-sel",
+      "website": "https://hadassahfoundationcam.org/",
+      "case": "23"
+    },
+    {
+      "id": "CM-05",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Buea",
+      "org": "Mike Yanou Foundation",
+      "sector": "Health",
+      "service": "Held school discussions on substance use prevention in 2024",
+      "people": "Secondary school students",
+      "source": "https://mikeyanoufoundation.org/drug-abuse-prevention-campaign-therese-secondary-school-buea/",
+      "website": "https://mikeyanoufoundation.org/",
+      "case": "23"
+    },
+    {
+      "id": "CM-06",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Buea",
+      "org": "Her Bloom Foundation",
+      "sector": "Livelihoods",
+      "service": "Offers skills training, mentoring and career guidance through OrphTeens",
+      "people": "Orphaned teenagers, especially young women",
+      "source": "https://herbloomfoundation.org/programs-involved-in/",
+      "website": "https://herbloomfoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "CM-07",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "Ebamut, Southwest Region",
+      "org": "DEHFOPAD Corporation",
+      "sector": "Education",
+      "service": "Provides textbooks, uniforms and tuition support for schoolchildren",
+      "people": "Children facing financial hardship",
+      "source": "https://dehfopad.org/",
+      "website": "https://dehfopad.org/",
+      "case": ""
+    },
+    {
+      "id": "CM-08",
+      "region": "Central Africa",
+      "country": "Cameroon",
+      "area": "North West Region",
+      "org": "Caritas Bamenda",
+      "sector": "Relief",
+      "service": "Provides food, shelter, health care and clean water",
+      "people": "Displaced families and vulnerable communities",
+      "source": "https://www.caritasbamenda.org/",
+      "website": "https://www.caritasbamenda.org/",
+      "case": ""
+    },
+    {
+      "id": "CF-01",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "Femmes en Danger Centrafrique (FED-RCA)",
+      "sector": "Civic",
+      "service": "Trains women mediators and organizes interfaith dialogue",
+      "people": "Women and religious community leaders",
+      "source": "https://www.fed-rca.org/paix-vivre-ensemble",
+      "website": "https://www.fed-rca.org/",
+      "case": ""
+    },
+    {
+      "id": "CF-02",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "ATD Fourth World",
+      "sector": "Education",
+      "service": "Runs street libraries and trains young volunteers to lead them",
+      "people": "Children with disrupted schooling",
+      "source": "https://www.atd-fourthworld.org/where-we-are/atd-fourth-world-africa/central-african-republic/",
+      "website": "https://www.atd-fourthworld.org/",
+      "case": ""
+    },
+    {
+      "id": "CF-03",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "Fondation Voix du Cœur",
+      "sector": "Education",
+      "service": "Provides literacy lessons, catch-up classes and referrals to schools",
+      "people": "Children living on the street",
+      "source": "https://fondationvoixducoeur.net/nos-activites/",
+      "website": "https://fondationvoixducoeur.net/",
+      "case": "17"
+    },
+    {
+      "id": "CF-04",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "Triangle Génération Humanitaire",
+      "sector": "Education",
+      "service": "Supported literacy and school enrollment with Fondation Voix du Cœur in 2021–23",
+      "people": "Children living on the street",
+      "source": "https://www.trianglegh.org/programmes/rc125/",
+      "website": "https://www.trianglegh.org/",
+      "case": "17"
+    },
+    {
+      "id": "CF-05",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "Initiative Bangui",
+      "sector": "Livelihoods",
+      "service": "Provided mentoring and loans to local entrepreneurs in 2025",
+      "people": "Small business founders",
+      "source": "https://initiative-international.org/pays-intervention-centrafrique/",
+      "website": "",
+      "case": ""
+    },
+    {
+      "id": "CF-06",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "org": "Association des Femmes Juristes de Centrafrique (AFJC)",
+      "sector": "Protection",
+      "service": "Offers legal, psychological and medical support",
+      "people": "Survivors of gender-based violence",
+      "source": "https://afjc-rca.org/la-clinique-juridique-de-lafjc-recoit-la-visite-du-ministre-de-la-justice/",
+      "website": "https://afjc-rca.org/",
+      "case": ""
+    },
+    {
+      "id": "CF-07",
+      "region": "Central Africa",
+      "country": "Central African Republic",
+      "area": "Boda and Bimbo districts",
+      "org": "Alliance for International Medical Action (ALIMA)",
+      "sector": "Health",
+      "service": "Trains health workers and improves hospital infrastructure",
+      "people": "Local health workers and patients",
+      "source": "https://alima.ngo/fr/decouvrir/nos-operations/republique-centrafricaine/",
+      "website": "https://alima.ngo/",
+      "case": ""
+    },
+    {
+      "id": "TD-01",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "Adré",
+      "org": "Médecins Sans Frontières",
+      "sector": "Health",
+      "service": "Provides pediatric consultations and treats severe child malnutrition",
+      "people": "Children requiring medical or nutritional care",
+      "source": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/chad",
+      "website": "https://www.msf.org/",
+      "case": ""
+    },
+    {
+      "id": "TD-02",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "Adré",
+      "org": "Acted",
+      "sector": "Water",
+      "service": "Built and maintained latrines in the informal settlement",
+      "people": "Refugees and displaced families",
+      "source": "https://www.acted.org/fr/tchad-apporter-une-assistance-durgence-aux-refugies-soudanais-a-la-frontiere-est/",
+      "website": "https://www.acted.org/",
+      "case": "06"
+    },
+    {
+      "id": "TD-03",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "Adré",
+      "org": "Croix-Rouge du Tchad",
+      "sector": "Water",
+      "service": "Led construction of latrines and showers for refugees",
+      "people": "Refugees in Adré",
+      "source": "https://adore.ifrc.org/Download.aspx?FileId=839765#page=14",
+      "website": "https://croix-rouge.td/",
+      "case": "06"
+    },
+    {
+      "id": "TD-04",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "Farchana and Tongori",
+      "org": "SAHKAL",
+      "sector": "Water",
+      "service": "Helped disinfect camp showers and latrines with UNICEF in 2024",
+      "people": "Families in refugee camps",
+      "source": "https://www.unicef.org/media/155286/file/Chad-Humanitarian-SitRep-L2-Scale-Up-March-2024.pdf#page=4",
+      "website": "",
+      "case": ""
+    },
+    {
+      "id": "TD-05",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "N’Djamena",
+      "org": "Association Dakouna Espoir",
+      "sector": "Protection",
+      "service": "Provides shelter, schooling and help reuniting children with families",
+      "people": "Children living on the street",
+      "source": "https://www.ndjamenaactu.com/2026/08/07/societe-dakouna-espoir-a-reinserer-pres-de-800-enfants-en-situation-de-rue/",
+      "website": "",
+      "case": ""
+    },
+    {
+      "id": "TD-06",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "N’Djamena",
+      "org": "SAHEL LIFE",
+      "sector": "Protection",
+      "service": "Conducts street outreach and helps reunite children with families",
+      "people": "Children living on the street",
+      "source": "https://sahel-life.org/fr/tschad-ndjamena-2/",
+      "website": "https://sahel-life.org/",
+      "case": ""
+    },
+    {
+      "id": "TD-07",
+      "region": "Central Africa",
+      "country": "Chad",
+      "area": "Ouaddaï",
+      "org": "Association pour le Développement Durable Économique, Social et Environnemental (ADDESE)",
+      "sector": "Relief",
+      "service": "Distributes basic necessities and hygiene kits in camps",
+      "people": "Refugees fleeing conflict",
+      "source": "https://addese.org/projects",
+      "website": "https://addese.org/",
+      "case": ""
+    },
+    {
+      "id": "CD-01",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Action de la Femme pour le Développement (AFEDEV)",
+      "sector": "Civic",
+      "service": "Trains young participants in peacebuilding and social cohesion",
+      "people": "Youth groups in the peace coalition",
+      "source": "https://afedev-rdc.org/realisation-details.php?id=13",
+      "website": "https://afedev-rdc.org/",
+      "case": ""
+    },
+    {
+      "id": "CD-02",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Helpcode",
+      "sector": "Education",
+      "service": "Supports schooling and vocational training with Foyer Ek’Abana",
+      "people": "Marginalized children and adolescents",
+      "source": "https://helpcode.org/en/projects/lets-bring-hope-to-the-democratic-republic-of-the-congo-starting-with-the-children",
+      "website": "https://helpcode.org/",
+      "case": "19"
+    },
+    {
+      "id": "CD-03",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Maison de la Femme ASBL",
+      "sector": "Education",
+      "service": "Supports school enrollment and basic literacy",
+      "people": "Vulnerable children including those affected by HIV",
+      "source": "https://www.mdfbukavu.org/programmes",
+      "website": "https://www.mdfbukavu.org/",
+      "case": ""
+    },
+    {
+      "id": "CD-04",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Panzi Foundation and Hospital",
+      "sector": "Health",
+      "service": "Combines medical care with counseling and legal assistance",
+      "people": "Survivors of sexual violence",
+      "source": "https://panzifoundation.org/",
+      "website": "https://panzifoundation.org/",
+      "case": ""
+    },
+    {
+      "id": "CD-05",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Association des Femmes Juristes Congolaises (AFEJUCO)",
+      "sector": "Protection",
+      "service": "Trained local workers to provide crisis support to survivors",
+      "people": "Survivors of gender-based violence",
+      "source": "https://afejuco.org/article.php?id=41",
+      "website": "https://afejuco.org/",
+      "case": ""
+    },
+    {
+      "id": "CD-06",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "org": "Foyer Ek’Abana",
+      "sector": "Protection",
+      "service": "Provides shelter and psychosocial support for children facing family rejection",
+      "people": "Children facing abandonment, especially girls",
+      "source": "https://www.ekabana.org/prsentationfe.html",
+      "website": "https://www.ekabana.org/",
+      "case": "19"
+    },
+    {
+      "id": "CD-07",
+      "region": "Central Africa",
+      "country": "Democratic Republic of the Congo",
+      "area": "South Kivu",
+      "org": "Action d’appui aux Femmes et Enfants en Détresse (AFED)",
+      "sector": "Relief",
+      "service": "Distributes food, water and school kits",
+      "people": "Displaced people and vulnerable households",
+      "source": "https://afedasbl.org/",
+      "website": "https://afedasbl.org/",
+      "case": ""
+    },
+    {
+      "id": "GQ-01",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Bata",
+      "org": "Aldeas Infantiles SOS Guinea Ecuatorial",
+      "sector": "Health",
+      "service": "Supports child health through a medical center",
+      "people": "Children and families",
+      "source": "https://sosguineaecuatorial.org/conocenos/",
+      "website": "https://sosguineaecuatorial.org/",
+      "case": ""
+    },
+    {
+      "id": "GQ-02",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Bioko Island",
+      "org": "Fundación Tortugas Bioko",
+      "sector": "Environment",
+      "service": "Monitors nesting beaches and supports coastal community development",
+      "people": "Communities near sea turtle nesting beaches",
+      "source": "https://www.fundaciontortugasbioko.org/en/nuestro-trabajo",
+      "website": "https://www.fundaciontortugasbioko.org/",
+      "case": ""
+    },
+    {
+      "id": "GQ-03",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Mainland and islands",
+      "org": "ANDEGE (Amigos de la Naturaleza y el Desarrollo de Guinea Ecuatorial)",
+      "sector": "Environment",
+      "service": "Promotes environmental education and community-led resource management",
+      "people": "Communities in mainland and island regions",
+      "source": "https://www.andege.org/",
+      "website": "https://www.andege.org/",
+      "case": ""
+    },
+    {
+      "id": "GQ-04",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Malabo",
+      "org": "Autismo Guinea Ecuatorial",
+      "sector": "Disability",
+      "service": "Offers financial assistance for speech therapy and child mental health care",
+      "people": "Children from families with limited means",
+      "source": "https://autismoge.org/index.php/formaciones-2/",
+      "website": "https://autismoge.org/",
+      "case": "21"
+    },
+    {
+      "id": "GQ-05",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Malabo",
+      "org": "Colectivo Eticultura",
+      "sector": "Disability",
+      "service": "Organizes inclusive sign language, music and arts workshops",
+      "people": "Children and youth with and without disabilities",
+      "source": "https://eticultura.org/",
+      "website": "https://eticultura.org/",
+      "case": "21"
+    },
+    {
+      "id": "GQ-06",
+      "region": "Central Africa",
+      "country": "Equatorial Guinea",
+      "area": "Malabo",
+      "org": "ONG Mbengono",
+      "sector": "Disability",
+      "service": "Supports an autism program with Malabo Hospital and university partners",
+      "people": "Children with autism",
+      "source": "https://mbengono.org/",
+      "website": "https://mbengono.org/",
+      "case": "21"
+    },
+    {
+      "id": "GA-01",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Libreville",
+      "org": "Sauvons la Planète",
+      "sector": "Environment",
+      "service": "Organizes beach cleanups and teaches shoreline safety",
+      "people": "Beach users and nearby residents",
+      "source": "https://sauvonslaplanete.lepacte241.ca/",
+      "website": "https://sauvonslaplanete.lepacte241.ca/",
+      "case": ""
+    },
+    {
+      "id": "GA-02",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Libreville",
+      "org": "Actions de solidarité internationale",
+      "sector": "Protection",
+      "service": "Offers medical, psychosocial and educational support",
+      "people": "Girls living on the street",
+      "source": "https://www.asi-france.org/",
+      "website": "https://www.asi-france.org/",
+      "case": "14"
+    },
+    {
+      "id": "GA-03",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Libreville",
+      "org": "Association Arc-en-Ciel",
+      "sector": "Protection",
+      "service": "Provides outreach, shelter and reintegration assistance",
+      "people": "Children experiencing homelessness, trafficking or violence",
+      "source": "https://www.associationarcencielgabon.com/actions",
+      "website": "https://www.associationarcencielgabon.com/",
+      "case": "14"
+    },
+    {
+      "id": "GA-04",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Owendo",
+      "org": "ONG New Smile",
+      "sector": "Health",
+      "service": "Organized a free mobile clinic and distributed supplies with partners",
+      "people": "Residents of Owendo",
+      "source": "https://www.ongnewsmile.org/",
+      "website": "https://www.ongnewsmile.org/",
+      "case": ""
+    },
+    {
+      "id": "GA-05",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Pongara",
+      "org": "Gabon Environnement",
+      "sector": "Environment",
+      "service": "Monitors sea turtles in collaboration with local communities",
+      "people": "Coastal communities near turtle nesting areas",
+      "source": "https://gabon-environnement.org/",
+      "website": "https://gabon-environnement.org/",
+      "case": ""
+    },
+    {
+      "id": "GA-06",
+      "region": "Central Africa",
+      "country": "Gabon",
+      "area": "Port-Gentil",
+      "org": "Synergies Enfants Gabon",
+      "sector": "Disability",
+      "service": "Supports early rehabilitation and trains caregivers in home exercises",
+      "people": "Children with disabilities and their families",
+      "source": "https://www.synergies-enfants-gabon.org/accueil",
+      "website": "https://www.synergies-enfants-gabon.org/",
+      "case": ""
+    },
+    {
+      "id": "CG-01",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Brazzaville",
+      "org": "Action Espoir des Enfants en Détresse",
+      "sector": "Education",
+      "service": "Supports school attendance and vocational training",
+      "people": "Children separated from their families",
+      "source": "https://reiper.org/member/aeed-action-espoir-des-enfants-en-detresse",
+      "website": "",
+      "case": ""
+    },
+    {
+      "id": "CG-02",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Brazzaville",
+      "org": "Ordre de Malte France",
+      "sector": "Health",
+      "service": "Runs prenatal and maternal care at Saint Kisito clinic",
+      "people": "Pregnant women, mothers and infants",
+      "source": "https://www.ordredemaltefrance.org/actions/congo-brazzaville/",
+      "website": "https://www.ordredemaltefrance.org/",
+      "case": ""
+    },
+    {
+      "id": "CG-03",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Nouabalé-Ndoki National Park",
+      "org": "Wildlife Conservation Society Congo",
+      "sector": "Environment",
+      "service": "Supports forest conservation and local livelihoods around the park",
+      "people": "Indigenous peoples and neighboring communities",
+      "source": "https://congo.wcs.org/en-us/Wild-Places/Nouabal%C3%A9-Ndoki-National-Park",
+      "website": "https://congo.wcs.org/",
+      "case": ""
+    },
+    {
+      "id": "CG-04",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Pointe-Noire",
+      "org": "Caritas diocésaine de Pointe-Noire",
+      "sector": "Protection",
+      "service": "Provides residential care, school placement and family tracing",
+      "people": "Children living on the street",
+      "source": "https://www.reiper.org/member/cam",
+      "website": "https://www.cam-caritas-pn.org/",
+      "case": ""
+    },
+    {
+      "id": "CG-05",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Pointe-Noire",
+      "org": "Foyer Père Anton",
+      "sector": "Protection",
+      "service": "Runs a day center and helps arrange school or vocational placements",
+      "people": "Children and youth living on the street",
+      "source": "https://www.reiper.org/member/foyer-pere-anton-fpa",
+      "website": "",
+      "case": "18"
+    },
+    {
+      "id": "CG-06",
+      "region": "Central Africa",
+      "country": "Republic of the Congo",
+      "area": "Pointe-Noire",
+      "org": "Samusocial Pointe-Noire",
+      "sector": "Protection",
+      "service": "Provides mobile outreach, emergency accommodation and referrals",
+      "people": "Children and youth living on the street",
+      "source": "https://samu-social-international.com/samusocial-pointe-noire/",
+      "website": "https://samu-social-international.com/samusocial-pointe-noire/",
+      "case": "18"
+    },
+    {
+      "id": "ST-01",
+      "region": "Central Africa",
+      "country": "São Tomé and Príncipe",
+      "area": "Lobata District",
+      "org": "Associação Kêlê",
+      "sector": "Education",
+      "service": "Supports school participation and helps students stay enrolled",
+      "people": "Children and young people",
+      "source": "https://kele.pt/faq/",
+      "website": "https://kele.pt/",
+      "case": ""
+    },
+    {
+      "id": "ST-02",
+      "region": "Central Africa",
+      "country": "São Tomé and Príncipe",
+      "area": "Príncipe Island",
+      "org": "Fundação Príncipe",
+      "sector": "Environment",
+      "service": "Works with communities to protect sea turtles through PROTETUGA",
+      "people": "Island communities",
+      "source": "https://fundacaoprincipe.org/en/projects/marine-conservation/protetuga",
+      "website": "https://fundacaoprincipe.org/",
+      "case": "29"
+    },
+    {
+      "id": "ST-03",
+      "region": "Central Africa",
+      "country": "São Tomé and Príncipe",
+      "area": "São Tomé Island",
+      "org": "Associação Programa Tatô",
+      "sector": "Environment",
+      "service": "Monitors turtle nesting beaches and supports alternative livelihoods",
+      "people": "Coastal communities",
+      "source": "https://www.programatato.org/en",
+      "website": "https://www.programatato.org/",
+      "case": "29"
+    },
+    {
+      "id": "ST-04",
+      "region": "Central Africa",
+      "country": "São Tomé and Príncipe",
+      "area": "Unspecified",
+      "org": "Associação Coração Santola",
+      "sector": "Education",
+      "service": "Supports schools and helps families meet basic needs",
+      "people": "Children and families",
+      "source": "https://www.associacaocoracaosantola.com/en",
+      "website": "https://www.associacaocoracaosantola.com/",
+      "case": ""
+    },
+    {
+      "id": "ST-05",
+      "region": "Central Africa",
+      "country": "São Tomé and Príncipe",
+      "area": "Unspecified",
+      "org": "MARAPA",
+      "sector": "Environment",
+      "service": "Supports small-scale fishing and protects coastal habitats",
+      "people": "Fishers and coastal communities",
+      "source": "https://marapastp.org/",
+      "website": "https://marapastp.org/",
+      "case": ""
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "01",
+      "place": "Freetown, Sierra Leone",
+      "country": "Sierra Leone",
+      "topic": "School scholarships",
+      "entries": [
+        "SL-03",
+        "SL-02"
+      ],
+      "comparison": "Both name Prince of Wales School and cover tuition or books. Francis Koroma reports awards there in 2023–25. The records do not identify any double payment.",
+      "question": "Ask the school to reconcile awards privately by term and expense. Share only the total still unpaid.",
+      "report_page": 3
+    },
+    {
+      "case": "02",
+      "place": "Makoko, Nigeria",
+      "country": "Nigeria",
+      "topic": "Digital learning",
+      "entries": [
+        "NG-23",
+        "NG-21"
+      ],
+      "comparison": "Slum2School describes digital learning facilities in public primary schools. Emmanuel Eze reports paying for computer training in the same community.",
+      "question": "Ask school leaders which labs have open seats and whether the constraint is equipment, instructors or hours.",
+      "report_page": 3
+    },
+    {
+      "case": "03",
+      "place": "Kolda, Senegal",
+      "country": "Senegal",
+      "topic": "School materials",
+      "entries": [
+        "SN-05",
+        "SN-06"
+      ],
+      "comparison": "Le Soleil supports preschool learning and trains teachers. Save Our Girls distributed school kits and works to keep girls in school. The age groups may differ.",
+      "question": "Compare kit contents and grades by school. If both need the same items, price a shared order and separate deliveries.",
+      "report_page": 3
+    },
+    {
+      "case": "04",
+      "place": "Labé, Guinea",
+      "country": "Guinea",
+      "topic": "Computer classes",
+      "entries": [
+        "GN-05",
+        "GN-06"
+      ],
+      "comparison": "Both describe computer classes. Villageois offers basic skills for young people and adults. Solidarité combines digital training with literacy and sewing for girls and young women.",
+      "question": "Compare course levels, enrollment dates and full classes. Refer applicants to an open course before buying devices.",
+      "report_page": 3
+    },
+    {
+      "case": "05",
+      "place": "Bamenda, Cameroon",
+      "country": "Cameroon",
+      "topic": "School fee assistance",
+      "entries": [
+        "CM-01",
+        "CM-02"
+      ],
+      "comparison": "Apoti reports helping with school fees in November 2026. EDGF lists school fee support for children from low-income families and children who have lost parents.",
+      "question": "Ask each school which terms and fee categories remain uncovered and whether another sponsor has already committed.",
+      "report_page": 3
+    },
+    {
+      "case": "06",
+      "place": "Adré, Chad",
+      "country": "Chad",
+      "topic": "Sanitation for displaced families",
+      "entries": [
+        "TD-02",
+        "TD-03"
+      ],
+      "comparison": "Acted describes latrine work in the informal settlement. The Red Cross reports latrines and showers in Adré. The sources do not establish that they worked on the same facilities.",
+      "question": "Have the local sanitation team reconcile facilities by site, working status and maintenance responsibility.",
+      "report_page": 4
+    },
+    {
+      "case": "07",
+      "place": "Luanda, Angola",
+      "country": "Angola",
+      "topic": "Community meals",
+      "entries": [
+        "AO-06",
+        "AO-07",
+        "AO-05"
+      ],
+      "comparison": "We Care and Ochoa describe feeding children through church networks. Toque de Amor describes community soup meals across Luanda Province for a wider mix of residents.",
+      "question": "Compare neighborhoods, days and spare meal capacity. Ask kitchens which days they regularly turn people away.",
+      "report_page": 4
+    },
+    {
+      "case": "08",
+      "place": "Lagos State, Nigeria",
+      "country": "Nigeria",
+      "topic": "School meals and household rations",
+      "entries": [
+        "NG-12",
+        "NG-11",
+        "NG-13"
+      ],
+      "comparison": "Lagos Food Bank describes meals in Agege. FoodClique names Ibeju Lekki and Lagos Mainland. Meals for All reports a shift to household rations distributed through public schools.",
+      "question": "Compare schools, grades and weekdays. Record meals eaten at school separately from packages taken home.",
+      "report_page": 4
+    },
+    {
+      "case": "09",
+      "place": "Chibia, Angola",
+      "country": "Angola",
+      "topic": "A shared water project",
+      "entries": [
+        "AO-01",
+        "AO-02"
+      ],
+      "comparison": "Both describe the same drought response. People in Need reports repairs across Humpata and Chibia. World Vision describes work in Chibia, including household water kits.",
+      "question": "Ask local water committees for one list of working and broken points. Reconcile site records before adding totals.",
+      "report_page": 4
+    },
+    {
+      "case": "10",
+      "place": "Maiduguri, Nigeria",
+      "country": "Nigeria",
+      "topic": "Meals after the 2024 floods",
+      "entries": [
+        "NG-20",
+        "NG-19"
+      ],
+      "comparison": "Both describe meals after the 2024 floods. One describes camp distributions and the other describes help for flood-affected families. These are historical accounts.",
+      "question": "For a future flood, confirm which kitchens can reopen and who will maintain a shared schedule by site and day.",
+      "report_page": 4
+    },
+    {
+      "case": "11",
+      "place": "Accra, Ghana",
+      "country": "Ghana",
+      "topic": "Transition into primary school",
+      "entries": [
+        "GH-03",
+        "GH-04"
+      ],
+      "comparison": "Street Girls Aid describes early learning for ages zero to six. Universal Wonderful Street Academy describes support for ages six to sixteen and entry into formal schooling.",
+      "question": "Ask about the transition at age six, open places and what families need to enroll. Track completed referrals in aggregate.",
+      "report_page": 5
+    },
+    {
+      "case": "12",
+      "place": "Cotonou, Benin",
+      "country": "Benin",
+      "topic": "Daytime support",
+      "entries": [
+        "BJ-04",
+        "BJ-05"
+      ],
+      "comparison": "Citoyen des Rues provides daytime services for children living on the street. VIA Don Bosco describes rest and literacy spaces for young people working in Dantokpa market.",
+      "question": "Ask outreach staff about age limits, hours and referral options for children who need both rest and school support.",
+      "report_page": 5
+    },
+    {
+      "case": "13",
+      "place": "Lomé, Togo",
+      "country": "Togo",
+      "topic": "Outreach, shelter and learning",
+      "entries": [
+        "TG-06",
+        "TG-05",
+        "TG-04"
+      ],
+      "comparison": "MAREM describes outreach and psychosocial support. A.N.G.E. offers temporary accommodation and schooling. Hälsa describes literacy classes and tutoring.",
+      "question": "Ask local teams how a young person moves between these services and where an intake delay interrupts that process.",
+      "report_page": 5
+    },
+    {
+      "case": "14",
+      "place": "Libreville, Gabon",
+      "country": "Gabon",
+      "topic": "Support for girls on the street",
+      "entries": [
+        "GA-03",
+        "GA-02"
+      ],
+      "comparison": "Arc-en-Ciel offers outreach and care for children facing several kinds of hardship. Actions de solidarité internationale focuses on girls living on the street.",
+      "question": "Compare intake criteria and out-of-hours coverage privately. Ask what support is available when a referral is declined.",
+      "report_page": 5
+    },
+    {
+      "case": "15",
+      "place": "Bissau, Guinea-Bissau",
+      "country": "Guinea-Bissau",
+      "topic": "Alternative care for children",
+      "entries": [
+        "GW-02",
+        "GW-03"
+      ],
+      "comparison": "ANA describes residential care through Casa do Coração. SOS describes family care and community services. Their eligibility rules and pathways into care need confirmation.",
+      "question": "Ask qualified local child protection staff which referral routes are available and where family support is missing.",
+      "report_page": 5
+    },
+    {
+      "case": "16",
+      "place": "Bamako, Mali",
+      "country": "Mali",
+      "topic": "Outreach and family support",
+      "entries": [
+        "ML-04",
+        "ML-02"
+      ],
+      "comparison": "Samusocial describes nighttime street outreach. A partner profile describes Kanuya joining outreach with Samusocial and offering shelter and family mediation.",
+      "question": "Confirm which rounds still run jointly. Record the outreach visit once and track any subsequent shelter placement separately.",
+      "report_page": 6
+    },
+    {
+      "case": "17",
+      "place": "Bangui, Central African Republic",
+      "country": "Central African Republic",
+      "topic": "Re-entry into school",
+      "entries": [
+        "CF-03",
+        "CF-04"
+      ],
+      "comparison": "Triangle names Fondation Voix du Cœur as its local partner on a 2021–23 project. Both describe literacy or school reintegration for children living on the street.",
+      "question": "Check whether the referral process continued after that project. Identify schools still able to accept new students.",
+      "report_page": 6
+    },
+    {
+      "case": "18",
+      "place": "Pointe-Noire, Republic of the Congo",
+      "country": "Republic of the Congo",
+      "topic": "School and vocational placements",
+      "entries": [
+        "CG-06",
+        "CG-05"
+      ],
+      "comparison": "The Foyer’s network profile describes a consortium with Samusocial and IECD for school and vocational placements. Samusocial also provides mobile outreach and shelter.",
+      "question": "Ask whether the consortium is active. Link outreach to placements and report completed enrollments only once.",
+      "report_page": 6
+    },
+    {
+      "case": "19",
+      "place": "Bukavu, DR Congo",
+      "country": "Democratic Republic of the Congo",
+      "topic": "Education and family support",
+      "entries": [
+        "CD-02",
+        "CD-06"
+      ],
+      "comparison": "Helpcode identifies Foyer Ek’Abana as a partner in work supporting children facing exclusion. The center also provides accommodation and psychosocial support.",
+      "question": "Ask the center for one shared account of education costs, partner contributions and remaining needs before opening an appeal.",
+      "report_page": 6
+    },
+    {
+      "case": "20",
+      "place": "Abidjan, Côte d’Ivoire",
+      "country": "Côte d’Ivoire",
+      "topic": "Childhood cancer care",
+      "entries": [
+        "CI-02",
+        "CI-01"
+      ],
+      "comparison": "The pediatric oncology network and Soleterre both describe the AKWABA accommodation project. Clinical services and lodging support different parts of a family’s stay.",
+      "question": "Ask the care team which costs remain open. Report nights of lodging separately from clinical visits and counts of families.",
+      "report_page": 6
+    },
+    {
+      "case": "21",
+      "place": "Malabo, Equatorial Guinea",
+      "country": "Equatorial Guinea",
+      "topic": "Support for children with disabilities",
+      "entries": [
+        "GQ-06",
+        "GQ-04",
+        "GQ-05"
+      ],
+      "comparison": "Mbengono describes autism services. Autismo offers assistance for therapy. Eticultura organizes inclusive learning and arts activities. These services can complement one another.",
+      "question": "Ask each provider about eligible ages, waiting times and referral routes. Keep the costs of therapy and activities separate.",
+      "report_page": 7
+    },
+    {
+      "case": "22",
+      "place": "Kanifing, The Gambia",
+      "country": "The Gambia",
+      "topic": "Clinical training and supplies",
+      "entries": [
+        "GM-02",
+        "GM-03"
+      ],
+      "comparison": "Both name Kanifing General Hospital. Horizons describes staff training in maternity and newborn care. Impact Health reports delivering medical supplies to the hospital.",
+      "question": "Ask the hospital to match its training plan to its stock records. Confirm which supplies are needed and already on order.",
+      "report_page": 7
+    },
+    {
+      "case": "23",
+      "place": "Buea, Cameroon",
+      "country": "Cameroon",
+      "topic": "School prevention programs",
+      "entries": [
+        "CM-04",
+        "CM-05"
+      ],
+      "comparison": "Hadassah describes mental health and prevention sessions across schools. Mike Yanou reports a 2024 campaign at Therese Secondary School. Current schedules are unknown.",
+      "question": "Compare school and grade calendars. Ask teachers where a follow-up session would be more useful than a repeat introduction.",
+      "report_page": 7
+    },
+    {
+      "case": "24",
+      "place": "Abuja, Nigeria",
+      "country": "Nigeria",
+      "topic": "Cancer screening",
+      "entries": [
+        "NG-01",
+        "NG-02"
+      ],
+      "comparison": "The first group describes a screening event in Jabi covering several cancers. Run For a Cure includes Abuja in its breast screening campaign. Dates and sites may differ.",
+      "question": "Ask organizers which clinics already have sessions booked and whether transport or follow-up appointments remain unfunded.",
+      "report_page": 7
+    },
+    {
+      "case": "25",
+      "place": "Mirriah and Dakoro, Niger",
+      "country": "Niger",
+      "topic": "Child nutrition services",
+      "entries": [
+        "NE-02",
+        "NE-03"
+      ],
+      "comparison": "ALIMA identifies BEFEN as a partner in Niger. Both report work in these districts. A single nutrition service may appear in both organizations’ reports.",
+      "question": "Have district teams confirm which facilities and periods belong to the shared program before combining treatment figures.",
+      "report_page": 7
+    },
+    {
+      "case": "26",
+      "place": "Ouagadougou, Burkina Faso",
+      "country": "Burkina Faso",
+      "topic": "Specialized and general support",
+      "entries": [
+        "BF-04",
+        "BF-03",
+        "BF-05"
+      ],
+      "comparison": "The groups describe street outreach, shelter or reintegration. KEOOGO specifically describes support for street-connected girls and their children.",
+      "question": "Ask providers about accommodation for young mothers, childcare and follow-up. Check whether general referrals meet those needs.",
+      "report_page": 8
+    },
+    {
+      "case": "27",
+      "place": "Nouakchott, Mauritania",
+      "country": "Mauritania",
+      "topic": "Support after violence",
+      "entries": [
+        "MR-04",
+        "MR-03"
+      ],
+      "comparison": "AFCF describes shelter and social follow-up. AMSME describes counseling, medical follow-up and referrals. A person may need both types of assistance.",
+      "question": "Let specialist teams agree on confidential referrals. Publish only approved contact routes and aggregate service gaps.",
+      "report_page": 8
+    },
+    {
+      "case": "28",
+      "place": "Mindelo, Cabo Verde",
+      "country": "Cabo Verde",
+      "topic": "Youth activities and professional training",
+      "entries": [
+        "CV-01",
+        "CV-02"
+      ],
+      "comparison": "Espaço Jovem operates youth centers in Mindelo. ACRIDES reported training professionals in Mindelo and Praia in 2022. The activities reach different participants.",
+      "question": "Ask whether staff still have access to that training and whether a new course could serve several centers at once.",
+      "report_page": 8
+    },
+    {
+      "case": "29",
+      "place": "São Tomé and Príncipe",
+      "country": "São Tomé and Príncipe",
+      "topic": "Similar work on different islands",
+      "entries": [
+        "ST-03",
+        "ST-02"
+      ],
+      "comparison": "Both organizations work on sea turtle conservation. Programa Tatô describes monitoring on São Tomé Island. Fundação Príncipe runs PROTETUGA on Príncipe Island.",
+      "question": "Keep the island budgets separate. Ask whether survey tools, volunteer training or equipment purchases could be shared.",
+      "report_page": 8
+    },
+    {
+      "case": "30",
+      "place": "Monrovia, Liberia",
+      "country": "Liberia",
+      "topic": "Continuity of school support",
+      "entries": [
+        "LR-05",
+        "LR-04"
+      ],
+      "comparison": "Growing Tree reported school fees in downtown Monrovia in 2024–25. Friends of Liberia Renewal Ministries reported elementary scholarships in 2025. Current commitments may differ.",
+      "question": "Ask schools for aggregate renewal needs by term. Separate continuing students from new awards and identify unfunded expenses.",
+      "report_page": 8
+    }
+  ],
+  "area_groups": [
+    {
+      "country": "Benin",
+      "area": "Borgou",
+      "sector": "Education",
+      "entries": [
+        "BJ-01",
+        "BJ-02"
+      ]
+    },
+    {
+      "country": "Benin",
+      "area": "Cotonou",
+      "sector": "Protection",
+      "entries": [
+        "BJ-04",
+        "BJ-05"
+      ]
+    },
+    {
+      "country": "Burkina Faso",
+      "area": "Ouagadougou",
+      "sector": "Protection",
+      "entries": [
+        "BF-03",
+        "BF-04",
+        "BF-05"
+      ]
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "sector": "Health",
+      "entries": [
+        "CI-01",
+        "CI-02"
+      ]
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "area": "Abidjan",
+      "sector": "Protection",
+      "entries": [
+        "CI-04",
+        "CI-05"
+      ]
+    },
+    {
+      "country": "Ghana",
+      "area": "Accra",
+      "sector": "Education",
+      "entries": [
+        "GH-01",
+        "GH-02",
+        "GH-03",
+        "GH-04"
+      ]
+    },
+    {
+      "country": "Ghana",
+      "area": "Accra",
+      "sector": "Food",
+      "entries": [
+        "GH-05",
+        "GH-06"
+      ]
+    },
+    {
+      "country": "Ghana",
+      "area": "Accra",
+      "sector": "Protection",
+      "entries": [
+        "GH-07",
+        "GH-08"
+      ]
+    },
+    {
+      "country": "Guinea",
+      "area": "Conakry",
+      "sector": "Protection",
+      "entries": [
+        "GN-03",
+        "GN-04"
+      ]
+    },
+    {
+      "country": "Guinea",
+      "area": "Labé",
+      "sector": "Education",
+      "entries": [
+        "GN-05",
+        "GN-06"
+      ]
+    },
+    {
+      "country": "Guinea-Bissau",
+      "area": "Bissau",
+      "sector": "Protection",
+      "entries": [
+        "GW-02",
+        "GW-03"
+      ]
+    },
+    {
+      "country": "Liberia",
+      "area": "Monrovia",
+      "sector": "Education",
+      "entries": [
+        "LR-04",
+        "LR-05"
+      ]
+    },
+    {
+      "country": "Liberia",
+      "area": "Montserrado County",
+      "sector": "Health",
+      "entries": [
+        "LR-06",
+        "LR-07",
+        "LR-08"
+      ]
+    },
+    {
+      "country": "Mali",
+      "area": "Bamako",
+      "sector": "Protection",
+      "entries": [
+        "ML-02",
+        "ML-03",
+        "ML-04"
+      ]
+    },
+    {
+      "country": "Mauritania",
+      "area": "Nouakchott",
+      "sector": "Protection",
+      "entries": [
+        "MR-03",
+        "MR-04"
+      ]
+    },
+    {
+      "country": "Niger",
+      "area": "Mirriah and Dakoro",
+      "sector": "Health",
+      "entries": [
+        "NE-02",
+        "NE-03"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Abuja",
+      "sector": "Health",
+      "entries": [
+        "NG-01",
+        "NG-02"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Borno State",
+      "sector": "Education",
+      "entries": [
+        "NG-03",
+        "NG-04"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Kano State",
+      "sector": "Health",
+      "entries": [
+        "NG-07",
+        "NG-08"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "sector": "Environment",
+      "entries": [
+        "NG-09",
+        "NG-10"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "sector": "Food",
+      "entries": [
+        "NG-11",
+        "NG-12",
+        "NG-13"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Lagos State",
+      "sector": "Health",
+      "entries": [
+        "NG-14",
+        "NG-15"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Lagos and Ogun states",
+      "sector": "Livelihoods",
+      "entries": [
+        "NG-16",
+        "NG-17"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Maiduguri, Borno",
+      "sector": "Relief",
+      "entries": [
+        "NG-19",
+        "NG-20"
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "area": "Makoko, Lagos",
+      "sector": "Education",
+      "entries": [
+        "NG-21",
+        "NG-22",
+        "NG-23"
+      ]
+    },
+    {
+      "country": "Senegal",
+      "area": "Dakar",
+      "sector": "Protection",
+      "entries": [
+        "SN-01",
+        "SN-02",
+        "SN-03"
+      ]
+    },
+    {
+      "country": "Senegal",
+      "area": "Kolda Region",
+      "sector": "Education",
+      "entries": [
+        "SN-04",
+        "SN-05",
+        "SN-06"
+      ]
+    },
+    {
+      "country": "Sierra Leone",
+      "area": "Freetown",
+      "sector": "Education",
+      "entries": [
+        "SL-01",
+        "SL-02",
+        "SL-03",
+        "SL-04"
+      ]
+    },
+    {
+      "country": "The Gambia",
+      "area": "Kanifing",
+      "sector": "Health",
+      "entries": [
+        "GM-02",
+        "GM-03"
+      ]
+    },
+    {
+      "country": "Togo",
+      "area": "Lomé",
+      "sector": "Protection",
+      "entries": [
+        "TG-05",
+        "TG-06"
+      ]
+    },
+    {
+      "country": "Angola",
+      "area": "Chibia",
+      "sector": "Water",
+      "entries": [
+        "AO-01",
+        "AO-02"
+      ]
+    },
+    {
+      "country": "Angola",
+      "area": "Luanda",
+      "sector": "Education",
+      "entries": [
+        "AO-03",
+        "AO-04"
+      ]
+    },
+    {
+      "country": "Angola",
+      "area": "Luanda",
+      "sector": "Food",
+      "entries": [
+        "AO-05",
+        "AO-06"
+      ]
+    },
+    {
+      "country": "Cameroon",
+      "area": "Bamenda",
+      "sector": "Education",
+      "entries": [
+        "CM-01",
+        "CM-02"
+      ]
+    },
+    {
+      "country": "Cameroon",
+      "area": "Buea",
+      "sector": "Health",
+      "entries": [
+        "CM-04",
+        "CM-05"
+      ]
+    },
+    {
+      "country": "Central African Republic",
+      "area": "Bangui",
+      "sector": "Education",
+      "entries": [
+        "CF-02",
+        "CF-03",
+        "CF-04"
+      ]
+    },
+    {
+      "country": "Chad",
+      "area": "Adré",
+      "sector": "Water",
+      "entries": [
+        "TD-02",
+        "TD-03"
+      ]
+    },
+    {
+      "country": "Chad",
+      "area": "N’Djamena",
+      "sector": "Protection",
+      "entries": [
+        "TD-05",
+        "TD-06"
+      ]
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "sector": "Education",
+      "entries": [
+        "CD-02",
+        "CD-03"
+      ]
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "area": "Bukavu",
+      "sector": "Protection",
+      "entries": [
+        "CD-05",
+        "CD-06"
+      ]
+    },
+    {
+      "country": "Equatorial Guinea",
+      "area": "Malabo",
+      "sector": "Disability",
+      "entries": [
+        "GQ-04",
+        "GQ-05",
+        "GQ-06"
+      ]
+    },
+    {
+      "country": "Gabon",
+      "area": "Libreville",
+      "sector": "Protection",
+      "entries": [
+        "GA-02",
+        "GA-03"
+      ]
+    },
+    {
+      "country": "Republic of the Congo",
+      "area": "Pointe-Noire",
+      "sector": "Protection",
+      "entries": [
+        "CG-04",
+        "CG-05",
+        "CG-06"
+      ]
+    }
+  ],
+  "area_group_method": "Two or more listings with identical country, area and primary sector. National and unspecified areas excluded. A shared label gives no proof of duplicate services.",
+  "austin_connections": [
+    {
+      "area": "Liberia",
+      "organization": "Initiative for a Better Africa",
+      "source": "https://www.ifbafrica.org/library-initiatives",
+      "note": "The organization credits an Austin student with raising funds for the Lucas Gunz Library at Eagle Nest Academy in 2021. Ask the school which materials it still lacks before organizing a book drive."
+    },
+    {
+      "area": "Liberia",
+      "organization": "Liberian Association of Austin Texas",
+      "source": "https://laataustin.org/",
+      "note": "This Central Texas community association could help identify diaspora groups already supporting schools in Liberia. Ask for an introduction to a local coordinator with permission from both sides."
+    },
+    {
+      "area": "West Africa",
+      "organization": "The Sow Family Foundation",
+      "source": "https://sowfamilyfoundation.org/our-global-reach/",
+      "note": "This Austin foundation lists Burkina Faso, Ghana, Mali, Niger and Senegal. Ask which education or water projects have a current local partner who can confirm outstanding costs."
+    },
+    {
+      "area": "Cameroon",
+      "organization": "DEHFOPAD Corporation",
+      "source": "https://dehfopad.org/partner-with-us/",
+      "note": "The organization lists an Austin contact and education work in southwest Cameroon. Ask whether a school partner can provide a current summary of uncovered tuition or supply needs."
+    }
+  ]
+}
