@@ -2,8 +2,8 @@ import {config,products} from './catalog.js';
 import {$,esc,url,money,product,details,link,btn,img,dept,category,inquiry,cards,crumb,eyebrow,intro,wrap,bag,badge,setQty,syncBag,notice,copyText,download} from './ui.js';
 import {exchange,exchangeTitle,bindExchange} from './exchange/exchange.js';
 import {charityTitle,charityView,bindCharities} from './charities/charities.js?v=map1';
-import {stories,bindStories} from './stories/stories.js?v=lion1';
-import {home} from './home.js?v=lion1';import {wholesale,gifts,sourcing,story,overview} from './pages.js';import {contact,bindContact} from './contact.js';
+import {stories,bindStories} from './stories/stories.js?v=lion2';
+import {home} from './home.js?v=lion2';import {wholesale,gifts,sourcing,story,overview} from './pages.js';import {contact,bindContact} from './contact.js';
 const content=$('#content'),staticViews={wholesale,gifts,sourcing,story,stories,overview};const pageNames={shop:'Shop',overview:'Business overview',story:'Our story',stories:'Stories',wholesale:'Wholesale',sourcing:'Sourcing',contact:'Contact',gifts:'Gifts',bag:'Your bag',order:'Order preview'};
 let route='',params=new URLSearchParams(),current;
 function closeMenu(){document.body.classList.remove('navopen');$('#menubtn').setAttribute('aria-expanded','false');$('#menubtn').setAttribute('aria-label','Open navigation')}

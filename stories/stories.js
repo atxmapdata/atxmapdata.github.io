@@ -8,6 +8,7 @@ const anansi = {
   title: 'Anansi and the Pot of Wisdom',
   heading: 'Anansi and the <em>Pot of Wisdom</em>',
   poster: 'stories/anansi.jpg',
+  movie: 'stories/anansi.mp4',
   region: 'Ghana',
   duration: '2 min 36 sec',
   question: 'How do you climb a tree with all the wisdom in the world strapped to your belly?',
@@ -32,12 +33,13 @@ const lion = {
   id: 'lion',
   title: 'The Lion in the Well',
   heading: 'The Lion <em>in the Well</em>',
-  poster: 'stories/lion.jpg',
+  poster: 'stories/lion.jpg?v=lion2',
+  movie: 'stories/lion.mp4?v=lion2',
   region: 'Southern Africa',
   duration: '3 min',
   question: 'Why would Hare stop for a nap on the day he’s supposed to meet a hungry lion?',
   about: 'A trick up Hare’s sleeve',
-  context: 'This clay animation is an original retelling inspired by the Sotho tale <em>Hare and the King of the Beasts</em>. Listen for the bird that sings before Lion’s first roar. When will you hear it again?',
+  context: 'This animated short is an original retelling inspired by the Sotho tale <em>Hare and the King of the Beasts</em>. Listen for the bird that sings before Lion’s first roar. When will you hear it again?',
   soundCaptions: 'stories/lion_cc.vtt',
   story: `
           <p>At first light, the grass was full of ears. Every one was listening. When Lion roared, the path emptied.</p>
@@ -76,8 +78,7 @@ export function storyFeature(){
   </section>`;
 }
 
-function tale({id,title,heading,poster,region,duration,question,about,context,story,questions,soundCaptions}){
-  const movie = `stories/${id}.mp4`;
+function tale({id,title,heading,poster,movie,region,duration,question,about,context,story,questions,soundCaptions}){
   return `<article class="tale" aria-labelledby="${id}-title">
     <div class="tale-stage">
       <div class="wrap tale-layout">

@@ -1,5 +1,5 @@
 import {product,card,cards,dept,category,shopLink,link,btn,img,wrap,intro,eyebrow,info} from './ui.js';
-import {storyFeature} from './stories/stories.js?v=lion1';
+import {storyFeature} from './stories/stories.js?v=lion2';
 const collections=[
  ['Home & Living','HOME-01','Textiles, baskets & accessories','Color, texture and craftsmanship for everyday spaces.'],
  ['Bath & Body','BODY-01','Shea, soap & daily rituals','Simple personal-care staples for the routines you enjoy.'],
